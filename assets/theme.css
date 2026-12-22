@@ -170,6 +170,9 @@ h1 {
   content: '→';
   color: var(--heading);
   font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
+  flex: none;
 }
 
 .menu-list a:hover {
@@ -1090,3 +1093,7 @@ img.chart {
     padding: 6px 10px 8px;
   }
 }
+
+/* Arrows in links and buttons are drawn larger than the words beside them. */
+@font-face{font-family:"IHArrow";src:local("Segoe UI Symbol"),local("Segoe UI"),local("Helvetica Neue"),local("Arial"),local("Roboto"),local("Noto Sans"),local("DejaVu Sans");unicode-range:U+2190-2192;size-adjust:170%}
+.topbar-link{font-family:"IHArrow",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
