@@ -481,6 +481,7 @@ h1 {
 }
 
 .table-wrap {
+  position: relative; /* keeps the hidden labels inside the scrolling box */
   overflow-x: auto;
 }
 
