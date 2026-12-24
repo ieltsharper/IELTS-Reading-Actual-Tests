@@ -11,6 +11,12 @@
     return document.getElementById(id);
   };
   var announce = $('announce');
+  // ?review=<id>: the teacher looking back at a student's work; nothing is loaded or saved then.
+  var REVIEW = (/[?&]review=([a-z0-9]{1,64})/.exec(location.search) || [])[1] || '';
+  // Tells the recorder (ih-track.js) what happened.
+  function tell(name, detail) {
+    document.dispatchEvent(new CustomEvent(name, { detail: detail }));
+  }
 
   // ---- Answer comparison ----
   function normalize(s) {
@@ -189,6 +195,7 @@
 
   // Called after every change on the page.
   function save() {
+    if (REVIEW) return;
     local.values = currentValues();
     local.at = new Date().toISOString();
     local.who = whoKey(who);
@@ -375,7 +382,7 @@
     overlay.innerHTML =
       '<form class="name-box" role="dialog" aria-modal="true" aria-labelledby="name-title" novalidate>' +
       '<h2 id="name-title">' + (change ? 'Change your name' : 'Before you start: what is your name?') + '</h2>' +
-      '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device.</p>' +
+      '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device. Your time on the page, the answers you change and your highlights are recorded for your teacher too.</p>' +
       '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name). A different name starts again with no answers.</p>' +
       '<label for="name-input">Your name</label>' +
       '<input id="name-input" type="text" autocomplete="name" maxlength="40" spellcheck="false">' +
@@ -544,8 +551,10 @@
     local.checkedAt = new Date().toISOString();
     save();
     flush(false);
+    tell('ih:check', { score: score });
   }
   function showAnswers() {
+    tell('ih:show');
     data.questions.forEach(function (q) {
       $('fb-' + q.id).hidden = false;
     });
@@ -553,6 +562,7 @@
   }
   function reset() {
     if (!window.confirm('Clear all your answers on this page?')) return;
+    tell('ih:reset');
     data.questions.forEach(function (q) {
       setValue(q, q.kind === 'multi' ? [] : '');
       clearMark(q);
@@ -723,10 +733,44 @@
     });
   }
 
-  restore();
+  if (!REVIEW) restore();
   update();
   drawTimer();
-  startSync();
+  if (!REVIEW) startSync();
+  startRecord();
+
+  // How the page was done, for the teacher: time per question group, answers changed, highlights.
+  // The script is part of the IELTS Harper Portal (same website).
+  function startRecord() {
+    window.IHPage = {
+      url: pageAddr,
+      title: pageTitle,
+      data: data,
+      review: REVIEW,
+      call: apiCall,
+      who: function () {
+        return who;
+      },
+      storedName: storedName,
+      signedIn: function () {
+        return !!token();
+      },
+      values: currentValues,
+      value: valueOf,
+      points: function (q) {
+        return result(q).points;
+      },
+      // Review: a student's answers, put on the page and marked.
+      show: function (values) {
+        showValues(values);
+        data.questions.forEach(mark);
+        update();
+      },
+    };
+    var tracker = document.createElement('script');
+    tracker.src = '/portal/ih-track.js';
+    document.head.appendChild(tracker);
+  }
 
   // For the automated checks only (no effect on students).
   window.__reading = { normalize: normalize, overLimit: overLimit, result: result, check: check, data: data, setValue: setValue };

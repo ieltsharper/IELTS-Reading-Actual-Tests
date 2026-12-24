@@ -20,15 +20,18 @@
   var SKIP = (me && me.getAttribute('data-skip')) || '';
   var COLORS = ((me && me.getAttribute('data-colors')) || '').split(',').map(function (c) { return c.trim(); }).filter(Boolean);
   var KEY = 'ih-annot:' + location.pathname;
+  // ?review=…: the teacher looking at a student's highlights; this browser's own are neither read nor changed.
+  var REVIEW = /[?&]review=/.test(location.search);
   var NOT_TEXT = 'script,style,select,option,input,textarea,button,.ih-tip,.ih-note,.ih-ni' + (SKIP ? ',' + SKIP : '');
 
   // state.scopes[scope][id] = { a, b, note, color, text }  (a, b: character offsets in the area's text)
   var state = { n: 0, scopes: {} };
   try {
-    var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    var saved = REVIEW ? null : JSON.parse(localStorage.getItem(KEY) || 'null');
     if (saved && saved.scopes) state = saved;
   } catch (e) {}
   function save() {
+    if (REVIEW) return;
     try {
       localStorage.setItem(KEY, JSON.stringify(state));
     } catch (e) {}
@@ -326,6 +329,19 @@
   else init();
 
   window.IHAnnotate = {
+    // Draws highlights saved elsewhere: [{ root, a, b, note, color, text }] (used by the teacher's review).
+    show: function (items) {
+      var roots = document.querySelectorAll(ROOTS);
+      var used = [];
+      items.forEach(function (h) {
+        var root = roots[h.root];
+        if (!root || !(h.b > h.a)) return;
+        var scope = scopeOf(root);
+        (state.scopes[scope] = state.scopes[scope] || {})['h' + ++state.n] = { a: h.a, b: h.b, note: h.note || '', color: h.color || '', text: h.text || '' };
+        if (used.indexOf(root) < 0) used.push(root);
+      });
+      used.forEach(apply);
+    },
     list: function () {
       var out = [];
       Object.keys(state.scopes).forEach(function (s) {
