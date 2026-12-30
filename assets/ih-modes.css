@@ -1,0 +1,115 @@
+/* IELTS Harper – Test/Practice mode (ih-modes.js) and the pictures under passage titles.
+   Master copy in IELTS-Reading-Passages-Compilation/assets/. Colours come from each site's theme.css. */
+.toolbar [hidden],
+.mode-note[hidden] {
+  display: none !important;
+}
+
+/* A submitted test cannot be sent again. */
+.toolbar #check-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.mode-badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mode-choices {
+  display: grid;
+  gap: 10px;
+}
+
+.mode-card {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mode-card strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 1.1rem;
+  color: var(--heading);
+}
+
+.mode-card span {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.mode-card:hover:enabled,
+.mode-card:focus-visible {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.mode-card:disabled {
+  opacity: 0.55;
+  cursor: progress;
+}
+
+.mode-hint {
+  margin: 10px 0 0 !important;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.mode-note {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-left: 4px solid var(--brand);
+  border-radius: 8px;
+  background: var(--brand-soft);
+  font-weight: 600;
+}
+
+/* Test mode: study guides could give answers away, so they appear only after submitting. */
+body.mode-test:not(.mode-done) details.strategy {
+  display: none;
+}
+
+/* The picture under a passage's title and subheading. */
+.p-figure {
+  margin: 0 0 20px;
+}
+
+.p-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.p-figure.whole img {
+  object-fit: contain;
+  background: #fff;
+}
+
+.p-figure figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.p-figure figcaption a {
+  color: inherit;
+}
