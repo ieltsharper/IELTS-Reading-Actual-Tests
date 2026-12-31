@@ -30,22 +30,29 @@ for (const p of data.passages) {
   let g;
   try { g = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { bad(p.slug, 'invalid JSON: ' + e.message); continue; }
   const body = norm(p.body.map(blockText).join(' '));
-  const keyNums = Object.keys(p.key).map(Number);
+  // "Choose TWO/THREE" questions keep their key on the group, not in p.key
+  const key = { ...p.key };
+  const multis = (p.groups || []).filter((x) => x.type === 'multi' && x.key);
+  for (const m of multis) for (const n of m.numbers) key[String(n)] = { answer: m.key.answer, accept: m.key.accept, multi: true };
+  const given = {};
+  const keyNums = Object.keys(key).map(Number);
   const seen = new Set();
   if (!g.step1 || !Array.isArray(g.types) || !g.types.length || !Array.isArray(g.walk) || !g.walk.length) { bad(p.slug, 'missing step1/types/walk'); continue; }
   for (const w of g.walk) {
     if (!w.para || !w.idea) bad(p.slug, 'walk item without para/idea');
     for (const a of w.answers || []) {
-      const k = p.key[String(a.q)];
+      const k = key[String(a.q)];
       if (!k) { bad(p.slug, `Q${a.q} is not in the key`); continue; }
       seen.add(Number(a.q));
-      const okAns = [k.answer, ...(k.accept || [])].flat().map(norm);
+      given[a.q] = norm(a.ans);
+      const okAns = (k.multi ? k.accept || [] : [k.answer, ...(k.accept || [])]).flat().map(norm);
       if (!okAns.includes(norm(a.ans))) bad(p.slug, `Q${a.q} answer "${a.ans}" differs from key "${k.answer}"`);
       if (!a.how) bad(p.slug, `Q${a.q} has no explanation`);
       if (a.quote) for (const frag of String(a.quote).split(/\.{3}|…/).map(norm).filter((x) => x.length > 2)) if (!body.includes(frag)) bad(p.slug, `Q${a.q} quote not in passage: "${frag}"`);
     }
   }
-  for (const n of keyNums) if (!seen.has(n)) bad(p.slug, `Q${n} not covered`);
+  for (const m of multis) { const l = m.numbers.map((n) => given[n]).filter(Boolean); if (new Set(l).size !== l.length) bad(p.slug, `Q${m.label} repeats a letter`); }
+  for (const n of keyNums) if (!seen.has(n)) { if (key[n].multi) console.log(`  note ${p.slug}: Q${n} (choose several) has no answer box`); else bad(p.slug, `Q${n} not covered`); }
   if (!checkOnly) p.strategy = renderStrategy(g);
   done++;
 }
