@@ -1,0 +1,31 @@
+{
+ "awl": [
+  {"word": "definition", "forms": ["define"], "sublist": 1, "vi": "định nghĩa, xác định", "context": "Sleep is awkward to **define** and easy to recognise."},
+  {"word": "individual", "forms": ["individuals"], "sublist": 1, "vi": "cá nhân, người", "context": "…thought to do something similar, since **individuals** of some species stay airborne for…"},
+  {"word": "involved", "forms": ["involved"], "sublist": 1, "vi": "tham gia, liên quan", "context": "…sleep that follows, and the connections **involved** are reinforced, so that memories formed…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "After a **period** the two halves change over."},
+  {"word": "research", "forms": ["researchers"], "sublist": 1, "vi": "nhà nghiên cứu", "context": "…what is happening inside the head, **researchers** use a short list of behavioural signs."},
+  {"word": "response", "forms": ["responsive"], "sublist": 1, "vi": "phản ứng nhanh nhạy", "context": "It becomes much less **responsive** to the world around it, so that a…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "Swifts are thought to do something **similar**, since individuals of some species stay…"},
+  {"word": "variables", "forms": ["varies"], "sublist": 1, "vi": "thay đổi, khác nhau", "context": "How much sleep an animal needs **varies** enormously."},
+  {"word": "maintenance", "forms": ["maintenance"], "sublist": 2, "vi": "sự bảo trì, duy trì", "context": "A third concerns **maintenance**: fluid moves more freely through the narrow spaces of…"},
+  {"word": "excluded", "forms": ["exclusive"], "sublist": 3, "vi": "loại trừ lẫn nhau", "context": "…of it happens is still argued over, and the arguments are not **exclusive**."},
+  {"word": "reaction", "forms": ["reaction"], "sublist": 3, "vi": "phản ứng", "context": "…a sound or a movement which would ordinarily produce a **reaction** produces none."},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "The arrangement raises an **obvious** problem for an animal that must keep working…"},
+  {"word": "option", "forms": ["optional"], "sublist": 4, "vi": "không bắt buộc", "context": "Whatever the purpose, it is plainly not **optional**."},
+  {"word": "energy", "forms": ["energy"], "sublist": 5, "vi": "năng lượng", "context": "The oldest proposal is that sleep saves **energy**, by shutting an animal down during…"},
+  {"word": "exposure", "forms": ["expose"], "sublist": 5, "vi": "làm lộ, đặt vào nguy hiểm", "context": "…safety, keeping an animal still and hidden when being active would **expose** it."},
+  {"word": "brief", "forms": ["briefly"], "sublist": 6, "vi": "trong thời gian ngắn", "context": "…the body lose their tone so completely that the animal is **briefly** paralysed."},
+  {"word": "incidence", "forms": ["incidentally"], "sublist": 6, "vi": "nhân tiện, ngẫu nhiên", "context": "Hibernation, **incidentally**, is not a long sleep and should not be confused with…"},
+  {"word": "survive", "forms": ["survive"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…so that memories formed during the day **survive** better than they otherwise would."},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "…feel safe enough to lie down **eventually** begin to collapse from the lack…"},
+  {"word": "reinforced", "forms": ["reinforced"], "sublist": 8, "vi": "củng cố, gia cố", "context": "…follows, and the connections involved are **reinforced**, so that memories formed during the…"},
+  {"word": "device", "forms": ["device"], "sublist": 9, "vi": "thiết bị", "context": "…recorded in the wild with a **device** fitted to its trunk, sleeps only…"},
+  {"word": "route", "forms": ["route"], "sublist": 9, "vi": "tuyến đường, lộ trình", "context": "…activity recorded while it learned the **route** are replayed during the sleep that…"},
+  {"word": "collapse", "forms": ["collapse"], "sublist": 10, "vi": "gục xuống, kiệt sức", "context": "…enough to lie down eventually begin to **collapse** from the lack of it."},
+  {"word": "enormous", "forms": ["enormously"], "sublist": 10, "vi": "vô cùng", "context": "How much sleep an animal needs varies **enormously**."}
+ ],
+ "collocations": [
+  {"collocation": "short period", "forms": ["short period"], "vi": "khoảng thời gian ngắn"}
+ ]
+}

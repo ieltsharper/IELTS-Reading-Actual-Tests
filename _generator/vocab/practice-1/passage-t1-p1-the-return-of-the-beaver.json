@@ -1,0 +1,29 @@
+{
+ "awl": [
+  {"word": "economic", "forms": ["economic"], "sublist": 1, "vi": "thuộc kinh tế", "context": "The wider case for tolerance is an **economic** one: a chain of beaver ponds…"},
+  {"word": "function", "forms": ["function"], "sublist": 1, "vi": "chức năng", "context": "…behind the dam has one essential **function**, which is to stay deep enough…"},
+  {"word": "policy", "forms": ["policy"], "sublist": 1, "vi": "chính sách", "context": "…the barley is now a question for **policy** rather than for natural history."},
+  {"word": "response", "forms": ["response"], "sublist": 1, "vi": "phản ứng, sự đáp lại", "context": "Dams are a **response** to shallow water, and the trigger seems to be…"},
+  {"word": "structure", "forms": ["structure"], "sublist": 1, "vi": "công trình", "context": "…inlet set well upstream of the **structure**, drains the pond quietly to a…"},
+  {"word": "consequences", "forms": ["consequences"], "sublist": 2, "vi": "hậu quả, hệ quả", "context": "The **consequences** for the valley are out of all proportion to the size…"},
+  {"word": "distinction", "forms": ["distinctly"], "sublist": 2, "vi": "một cách rõ rệt", "context": "…face is strengthened with iron they are both unusually hard and **distinctly** orange."},
+  {"word": "final", "forms": ["finally"], "sublist": 2, "vi": "cuối cùng", "context": "…colony moves on and the dam **finally** fails, the pond drains and its…"},
+  {"word": "range", "forms": ["range"], "sublist": 2, "vi": "vùng phân bố", "context": "…back across much of its former **range**, and with it has come a…"},
+  {"word": "layer", "forms": ["layers"], "sublist": 3, "vi": "lớp, tầng", "context": "The coat has two **layers**: long outer hairs and, beneath them, a dense…"},
+  {"word": "proportion", "forms": ["proportion"], "sublist": 3, "vi": "sự tương xứng", "context": "…the valley are out of all **proportion** to the size of the animal."},
+  {"word": "removed", "forms": ["removal", "removed"], "sublist": 3, "vi": "sự loại bỏ; loại bỏ, lấy đi", "context": "…of marshes for farmland and the **removal** of dams and fallen timber to…"},
+  {"word": "licence", "forms": ["licences"], "sublist": 5, "vi": "giấy phép", "context": "Where such measures fail, **licences** allow dams to be removed."},
+  {"word": "marginal", "forms": ["margins"], "sublist": 5, "vi": "lề, rìa", "context": "The shallow **margins** fill with frogs, dragonflies and young fish."},
+  {"word": "recovery", "forms": ["recovery"], "sublist": 6, "vi": "sự phục hồi", "context": "**Recovery**, when it came, was rapid, and it has not been painless."},
+  {"word": "channel", "forms": ["channels"], "sublist": 7, "vi": "kênh, dòng dẫn nước", "context": "…a single stream can become a staircase of ponds, pools and side **channels**."},
+  {"word": "isolated", "forms": ["isolated"], "sublist": 7, "vi": "bị cô lập, tách biệt", "context": "…it clung on in a few **isolated** populations along remote rivers, and in…"},
+  {"word": "release", "forms": ["releasing", "releases"], "sublist": 7, "vi": "thả ra; thải ra, giải phóng", "context": "…has therefore been about living alongside a rodent rather than merely **releasing** one."},
+  {"word": "survive", "forms": ["survived"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…the twentieth century the Eurasian beaver **survived** only in scattered pockets in France,…"},
+  {"word": "uniform", "forms": ["uniform"], "sublist": 8, "vi": "trang phục quen thuộc", "context": "…centuries the hats made from that felt were the **uniform** of respectable Europe."},
+  {"word": "trigger", "forms": ["trigger"], "sublist": 9, "vi": "tác nhân gây ra", "context": "…response to shallow water, and the **trigger** seems to be sound: a beaver…"}
+ ],
+ "collocations": [
+  {"collocation": "essential function", "forms": ["essential function"], "vi": "chức năng thiết yếu"},
+  {"collocation": "natural history", "forms": ["natural history"], "vi": "lịch sử tự nhiên"}
+ ]
+}

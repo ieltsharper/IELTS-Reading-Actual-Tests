@@ -1,0 +1,40 @@
+{
+ "awl": [
+  {"word": "authority", "forms": ["authoritative"], "sublist": 1, "vi": "chuẩn, có thẩm quyền", "context": "Once an **authoritative** hour was available to everyone, it could be used to…"},
+  {"word": "available", "forms": ["available"], "sublist": 1, "vi": "sẵn có", "context": "Once an authoritative hour was **available** to everyone, it could be used to…"},
+  {"word": "definition", "forms": ["defined"], "sublist": 1, "vi": "định nghĩa, xác định", "context": "…accept that a distant institution now **defined** when a local day began and…"},
+  {"word": "distribution", "forms": ["distribute"], "sublist": 1, "vi": "phân bố, phân phát", "context": "…to the telegraph network they could **distribute** a signal daily to stations, post…"},
+  {"word": "established", "forms": ["establish"], "sublist": 1, "vi": "xác định, chứng minh", "context": "…collisions found that they could not **establish** the order in which events had happened."},
+  {"word": "legal", "forms": ["legal"], "sublist": 1, "vi": "thuộc pháp luật, hợp pháp", "context": "There was also a **legal** muddle, because the law still recognised local time:…"},
+  {"word": "principle", "forms": ["principle"], "sublist": 1, "vi": "nguyên tắc, nguyên lý", "context": "…fractions of a second, but the **principle** is unchanged: somewhere a clock is…"},
+  {"word": "administration", "forms": ["administrative"], "sublist": 2, "vi": "thuộc hành chính", "context": "It is an **administrative** convenience, invented for the convenience of traffic, and the…"},
+  {"word": "computer", "forms": ["computer"], "sublist": 2, "vi": "máy tính", "context": "…ball are the signals that synchronise **computer** networks and satellites, accurate now to…"},
+  {"word": "institute", "forms": ["institution"], "sublist": 2, "vi": "tổ chức, cơ quan", "context": "…was to accept that a distant **institution** now defined when a local day…"},
+  {"word": "region", "forms": ["regions"], "sublist": 2, "vi": "vùng, khu vực", "context": "…for years afterwards, and a few **regions** chose offsets of half an hour…"},
+  {"word": "document", "forms": ["document"], "sublist": 3, "vi": "tài liệu", "context": "…law still recognised local time: a **document** signed, a licence expiring or a…"},
+  {"word": "scheme", "forms": ["scheme"], "sublist": 3, "vi": "kế hoạch, chương trình", "context": "…and 1880s for a single global **scheme** of standard hours reckoned from one meridian."},
+  {"word": "shift", "forms": ["shifts"], "sublist": 3, "vi": "ca (làm việc)", "context": "…to govern not only trains but **shifts**, school lessons, market openings and the…"},
+  {"word": "conference", "forms": ["conference"], "sublist": 4, "vi": "hội nghị", "context": "At a **conference** held in Washington in 1884, delegates from a large number…"},
+  {"word": "investigation", "forms": ["investigating"], "sublist": 4, "vi": "điều tra, nghiên cứu", "context": "Passengers missed connections, and inspectors **investigating** collisions found that they could not establish…"},
+  {"word": "consultation", "forms": ["consulted"], "sublist": 5, "vi": "được xem", "context": "…fall on either side of a deadline depending on which clock was **consulted**."},
+  {"word": "generation", "forms": ["generation"], "sublist": 5, "vi": "thế hệ", "context": "The railway destroyed that comfortable vagueness within a **generation**."},
+  {"word": "licence", "forms": ["licence"], "sublist": 5, "vi": "giấy phép", "context": "…local time: a document signed, a **licence** expiring or a poll closing at…"},
+  {"word": "network", "forms": ["network", "networks"], "sublist": 5, "vi": "mạng lưới", "context": "Once observatories were wired to the telegraph **network** they could distribute a signal daily…"},
+  {"word": "accurate", "forms": ["accurate"], "sublist": 6, "vi": "chính xác", "context": "An **accurate** hour had become something that could be transmitted, bought and sold."},
+  {"word": "display", "forms": ["display"], "sublist": 6, "vi": "hiển thị", "context": "…and a large interchange station might **display** half a dozen clocks, one for…"},
+  {"word": "confirmed", "forms": ["confirm"], "sublist": 7, "vi": "phê chuẩn", "context": "Parliament did not **confirm** Greenwich time as the legal time of Great Britain…"},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "The recommendation bound nobody, and adoption took **decades**; several countries kept their own meridian…"},
+  {"word": "global", "forms": ["global"], "sublist": 7, "vi": "toàn cầu", "context": "…1870s and 1880s for a single **global** scheme of standard hours reckoned from…"},
+  {"word": "transmission", "forms": ["transmitted"], "sublist": 7, "vi": "truyền, phát", "context": "An accurate hour had become something that could be **transmitted**, bought and sold."},
+  {"word": "visible", "forms": ["invisible"], "sublist": 7, "vi": "vô hình", "context": "…of a few minutes between one church clock and the next was **invisible**."},
+  {"word": "abandon", "forms": ["abandon"], "sublist": 8, "vi": "từ bỏ, bỏ hoang", "context": "…railway and the telegraph persuaded the world to **abandon** its own local hour."},
+  {"word": "chart", "forms": ["charts"], "sublist": 8, "vi": "biểu đồ, bảng", "context": "**Charts** and almanacs measured longitude from a variety of starting lines, and a…"},
+  {"word": "inspection", "forms": ["inspectors"], "sublist": 8, "vi": "thanh tra viên", "context": "Passengers missed connections, and **inspectors** investigating collisions found that they could not establish…"},
+  {"word": "offset", "forms": ["offsets"], "sublist": 8, "vi": "độ lệch (giờ)", "context": "…afterwards, and a few regions chose **offsets** of half an hour rather than…"},
+  {"word": "revolution", "forms": ["revolution"], "sublist": 9, "vi": "cuộc cách mạng", "context": "The result was a quiet **revolution** in everyday discipline."}
+ ],
+ "collocations": [
+  {"collocation": "face (a) problem", "forms": ["faced the same problem"], "vi": "đối mặt với vấn đề"},
+  {"collocation": "hold (a) conference", "forms": ["conference held"], "vi": "tổ chức hội nghị"}
+ ]
+}

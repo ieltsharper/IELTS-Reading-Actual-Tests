@@ -1,0 +1,36 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area"], "sublist": 1, "vi": "khu vực", "context": "No individual bee can survey such an **area**, and there is nobody in the…"},
+  {"word": "available", "forms": ["available"], "sublist": 1, "vi": "sẵn có", "context": "No bee compares the patches **available** to the colony, and none needs to."},
+  {"word": "indicate", "forms": ["indicated"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "…to the place the model had **indicated**, although no bee had ever been there."},
+  {"word": "individual", "forms": ["individual"], "sublist": 1, "vi": "cá nhân, từng cá thể", "context": "No **individual** bee can survey such an area, and there is nobody in…"},
+  {"word": "issues", "forms": ["issue"], "sublist": 1, "vi": "đưa ra (mệnh lệnh)", "context": "…such an area, and there is nobody in the hive to **issue** orders."},
+  {"word": "research", "forms": ["researchers"], "sublist": 1, "vi": "nhà nghiên cứu", "context": "A number of **researchers** argued that recruits in fact found the food by…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "The richer the **source** — the sweeter the nectar, the easier the flowers…"},
+  {"word": "features", "forms": ["features", "feature"], "sublist": 2, "vi": "đặc điểm", "context": "…as the waggle run, carries the message, and two of its **features** matter."},
+  {"word": "site", "forms": ["site", "sites"], "sublist": 2, "vi": "địa điểm", "context": "…the number of foragers visiting a **site** rises quickly while it remains productive…"},
+  {"word": "survey", "forms": ["survey"], "sublist": 2, "vi": "quan sát, dò xét", "context": "No individual bee can **survey** such an area, and there is nobody in…"},
+  {"word": "circumstances", "forms": ["circumstances"], "sublist": 3, "vi": "hoàn cảnh", "context": "…a fair one, since in ordinary **circumstances** the two explanations predict much the…"},
+  {"word": "specified", "forms": ["specified"], "sublist": 3, "vi": "nêu rõ, quy định", "context": "…the course that the dance had **specified**, and then began to search when…"},
+  {"word": "communication", "forms": ["communication"], "sublist": 4, "vi": "sự giao tiếp, truyền thông", "context": "…has instead is a system of **communication** in which a forager that has…"},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "…relative to the sun has an **obvious** weakness, which is that the sun moves."},
+  {"word": "predicted", "forms": ["predict"], "sublist": 4, "vi": "dự đoán", "context": "…one, since in ordinary circumstances the two explanations **predict** much the same behaviour."},
+  {"word": "alter", "forms": ["alter"], "sublist": 5, "vi": "thay đổi, biến đổi", "context": "…detained inside the hive will slowly **alter** the angle of her run, as…"},
+  {"word": "energy", "forms": ["energetically"], "sublist": 5, "vi": "một cách hăng hái", "context": "…depends on how long and how **energetically** the dancer performs, the number of…"},
+  {"word": "brief", "forms": ["brief"], "sublist": 6, "vi": "ngắn gọn, ngắn ngủi", "context": "…dance, while a mediocre find produces a **brief** dance or none at all."},
+  {"word": "revealed", "forms": ["reveals"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "…that the sky produces, and that pattern **reveals** where the sun must be."},
+  {"word": "trace", "forms": ["traces"], "sublist": 6, "vi": "vạch ra", "context": "…on the next, so that her path **traces** a flattened figure of eight."},
+  {"word": "reverse", "forms": ["reverses", "reversing"], "sublist": 7, "vi": "quay ngược lại; đảo ngược", "context": "…bee runs in a tight circle, **reverses**, circles again, and goes on reversing…"},
+  {"word": "detected", "forms": ["detect"], "sublist": 8, "vi": "phát hiện", "context": "…is enough, because a bee can **detect** the pattern of polarised light that…"},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "…bees and dishes of sugar water **eventually** earned him a share of a…"},
+  {"word": "exploitation", "forms": ["exploit"], "sublist": 8, "vi": "khai thác, lợi dụng", "context": "…day it has to find and **exploit** patches of flowers that are scattered…"},
+  {"word": "inspection", "forms": ["inspect"], "sublist": 8, "vi": "kiểm tra", "context": "Scouts are drawn away to **inspect** the sites that rivals are advertising, and…"},
+  {"word": "ceases", "forms": ["ceases"], "sublist": 9, "vi": "chấm dứt", "context": "…dancing for the poorer cavities gradually **ceases**, until almost every dancer is advertising…"},
+  {"word": "duration", "forms": ["duration"], "sublist": 9, "vi": "khoảng thời gian", "context": "The second feature is **duration**."},
+  {"word": "portion", "forms": ["portion"], "sublist": 9, "vi": "phần", "context": "The straight **portion**, known as the waggle run, carries the message, and two…"},
+  {"word": "persistent", "forms": ["persistent", "persistence"], "sublist": 10, "vi": "dai dẳng, kiên trì; sự kiên trì, dai dẳng", "context": "…the more vigorous and the more **persistent** the dance, while a mediocre find…"}
+ ],
+ "collocations": [
+  {"collocation": "universally accepted", "forms": ["universally accepted"], "vi": "được mọi người chấp nhận"}
+ ]
+}
