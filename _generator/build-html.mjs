@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decorate } from './decorate.mjs';
+import { withStudy } from './study.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORTAL = 'https://ieltsharper.github.io/portal/';
@@ -343,7 +344,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const topics = fs
     .readdirSync(path.join(root, 'data'))
     .filter((f) => f.endsWith('.json'))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8')))
+    .map((f) => withStudy(JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8')), root))
     .sort((a, b) => (a.slug.startsWith('practice') - b.slug.startsWith('practice')) || a.topic.localeCompare(b.topic));
   for (const t of topics) {
     const dir = path.join(root, t.slug);

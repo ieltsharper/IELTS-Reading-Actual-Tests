@@ -854,6 +854,11 @@ input[type='text'] {
   background: var(--brand-soft);
 }
 
+/* The Vietnamese meaning column of the vocabulary tables. */
+.vocab :is(th, td):nth-child(3) {
+  min-width: 6em;
+}
+
 .q-nav {
   display: flex;
   flex-wrap: wrap;

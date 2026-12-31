@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { renderStrategy } from './study.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const topic = process.argv[2];
@@ -19,34 +20,8 @@ const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
 const norm = (s) => String(s).replace(/[‘’‛′`]/g, "'").replace(/[“”„]/g, '"').replace(/[–—−]/g, '-').replace(/\s+/g, ' ').trim().toLowerCase();
 const runsText = (runs) => (runs || []).map((r) => r.t ?? '').join('');
 const blockText = (b) => (b.runs ? runsText(b.runs) : Array.isArray(b) ? b.map(blockText).join(' ') : JSON.stringify(b));
-const T = (t, o = {}) => ({ t, ...o });
-const P = (runs, extra = {}) => ({ type: 'p', runs: runs.map((r) => (typeof r === 'string' ? T(r) : r)), ...extra });
-const H = (t) => ({ type: 'h', runs: [T(t)] });
-
 let problems = 0;
 const bad = (slug, msg) => { problems++; console.log(`  PROBLEM ${slug}: ${msg}`); };
-
-function render(g) {
-  const out = [H('Bước 1 – Đọc tiêu đề, nắm chủ đề'), P([g.step1])];
-  out.push(H('Bước 2 – Phân loại câu hỏi'));
-  out.push({ type: 'table', rows: g.types.map((r) => r.map((c) => [P([c])])) });
-  if (g.typesNote) out.push(P([g.typesNote]));
-  out.push(H('Bước 3 – Đọc One-Shot: đến đoạn nào chốt hết câu hỏi của đoạn đó'));
-  for (const w of g.walk) {
-    out.push(P([T(`${w.para} – `, { b: true }), w.idea]));
-    for (const a of w.answers || []) {
-      const runs = [T(`Câu ${a.q} → ${a.ans}. `, { b: true }), a.how];
-      if (a.quote) runs.push(T(` Trích: "${a.quote}"`, { i: true }));
-      out.push(P(runs, { list: true }));
-    }
-    if (w.note) out.push(P([T('Lưu ý: ', { b: true }), w.note], { list: true }));
-  }
-  if (g.tips?.length) {
-    out.push(H('Bẫy cần tránh'));
-    for (const t of g.tips) out.push(P([t], { list: true }));
-  }
-  return out;
-}
 
 let done = 0;
 for (const p of data.passages) {
@@ -71,7 +46,7 @@ for (const p of data.passages) {
     }
   }
   for (const n of keyNums) if (!seen.has(n)) bad(p.slug, `Q${n} not covered`);
-  if (!checkOnly) p.strategy = render(g);
+  if (!checkOnly) p.strategy = renderStrategy(g);
   done++;
 }
 console.log(`${topic}: ${done} guide file(s) read, ${problems} problem(s)`);
