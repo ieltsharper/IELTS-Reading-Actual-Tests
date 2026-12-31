@@ -1,0 +1,37 @@
+{
+ "awl": [
+  {"word": "create", "forms": ["creating"], "sublist": 1, "vi": "tạo ra", "context": "…all their plants, animals, and germs, **creating** a kind of environment to which…"},
+  {"word": "environment", "forms": ["environmental", "environment"], "sublist": 1, "vi": "thuộc môi trường; môi trường", "context": "It has to do with **environmental** contrasts."},
+  {"word": "established", "forms": ["establishment", "established"], "sublist": 1, "vi": "sự thành lập, cơ sở; thành lập, thiết lập", "context": "Their artificial re-**establishment** of connections through the commingling of Old and New World…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "Many wandered free with little more **evidence** of their connection to humanity than…"},
+  {"word": "export", "forms": ["export"], "sublist": 1, "vi": "xuất khẩu", "context": "The **export** of America’s native animals has not revolutionised Old World agriculture or…"},
+  {"word": "factors", "forms": ["factor"], "sublist": 1, "vi": "yếu tố", "context": "The crucial **factor** was not people, plants, or animals, but germs."},
+  {"word": "significant", "forms": ["significant"], "sublist": 1, "vi": "đáng kể, quan trọng", "context": "…one of the more spectacular and **significant** ecological events of the past millennium."},
+  {"word": "features", "forms": ["feature"], "sublist": 2, "vi": "đặc điểm", "context": "…invaders, which was the most spectacular **feature** of the Old World’s invasion of…"},
+  {"word": "contribution", "forms": ["contribution"], "sublist": 3, "vi": "sự đóng góp", "context": "The New World’s great **contribution** to the Old is in crop plants."},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "Amerindians had not adapted to European germs, and so **initially** their numbers plunged."},
+  {"word": "instance", "forms": ["instance"], "sublist": 3, "vi": "ví dụ (for instance)", "context": "…that it fostered divergent evolution; for **instance**, the development of rattlesnakes on one…"},
+  {"word": "sufficient", "forms": ["insufficient"], "sublist": 3, "vi": "không đầy đủ", "context": "…farmland, but all these together are **insufficient** to explain the degree of their defeat."},
+  {"word": "contrast", "forms": ["contrasts"], "sublist": 4, "vi": "sự tương phản", "context": "It has to do with environmental **contrasts**."},
+  {"word": "domestic", "forms": ["domesticated"], "sublist": 4, "vi": "được thuần hóa", "context": "…World had no equivalents to the **domesticated** animals associated with the Old World,…"},
+  {"word": "stress", "forms": ["stress"], "sublist": 4, "vi": "sự căng thẳng, áp lực", "context": "The native flora could not tolerate the **stress**."},
+  {"word": "decline", "forms": ["decline"], "sublist": 5, "vi": "sự suy giảm", "context": "That **decline** has reversed in our time as Amerindian populations have adapted to…"},
+  {"word": "equivalent", "forms": ["equivalents"], "sublist": 5, "vi": "vật tương đương", "context": "…pig, the New World had no **equivalents** to the domesticated animals associated with…"},
+  {"word": "evolution", "forms": ["evolution"], "sublist": 5, "vi": "sự tiến hóa", "context": "…so long that it fostered divergent **evolution**; for instance, the development of rattlesnakes…"},
+  {"word": "exposure", "forms": ["exposing"], "sublist": 5, "vi": "làm lộ ra", "context": "…they were stripping and burning forests, **exposing** the native minor flora to direct…"},
+  {"word": "adaptation", "forms": ["adapted"], "sublist": 7, "vi": "thích nghi, điều chỉnh", "context": "…environment to which they were already **adapted**, and so they increased in number."},
+  {"word": "global", "forms": ["global"], "sublist": 7, "vi": "toàn cầu", "context": "…peoples, goes far to explain the **global** population explosion of the past three centuries."},
+  {"word": "reverse", "forms": ["reversed"], "sublist": 7, "vi": "đảo ngược", "context": "After 1492, human voyagers in part **reversed** this tendency."},
+  {"word": "crucial", "forms": ["crucial"], "sublist": 8, "vi": "rất quan trọng", "context": "The **crucial** factor was not people, plants, or animals, but germs."},
+  {"word": "displacement", "forms": ["displaced"], "sublist": 8, "vi": "bị dịch chuyển, thay thế", "context": "…Old World, but turkeys have not **displaced** chickens and geese, and guinea pigs…"},
+  {"word": "revolution", "forms": ["revolutionised"], "sublist": 9, "vi": "cách mạng hóa", "context": "…of America’s native animals has not **revolutionised** Old World agriculture or ecosystems as…"}
+ ],
+ "collocations": [
+  {"collocation": "commonly known", "forms": ["commonly known"], "vi": "thường được gọi là"},
+  {"collocation": "create (an) environment", "forms": ["creating a kind of environment"], "vi": "tạo ra môi trường"},
+  {"collocation": "crucial factor", "forms": ["crucial factor"], "vi": "yếu tố quyết định"},
+  {"collocation": "indigenous people", "forms": ["indigenous peoples"], "vi": "người bản địa"},
+  {"collocation": "little evidence", "forms": ["little more evidence"], "vi": "ít bằng chứng, dấu vết"},
+  {"collocation": "prove useful", "forms": ["proved useful"], "vi": "tỏ ra hữu ích"}
+ ]
+}
