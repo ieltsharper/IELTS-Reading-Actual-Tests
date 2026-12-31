@@ -1,0 +1,38 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area", "areas"], "sublist": 1, "vi": "khu vực", "context": "Excavating the ruins is a challenge because of the vast **area** they cover."},
+  {"word": "assume", "forms": ["assume"], "sublist": 1, "vi": "cho rằng, giả định", "context": "…in early seasons led us to **assume** that we were looking at a…"},
+  {"word": "period", "forms": ["periods"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "…you have different walls from different **periods** giving signatures that all go in…"},
+  {"word": "principle", "forms": ["principle"], "sublist": 1, "vi": "nguyên tắc, nguyên lý", "context": "…is magnetometry, which works on the **principle** that magnetic fields at the surface…"},
+  {"word": "variables", "forms": ["variations", "vary"], "sublist": 1, "vi": "sự biến đổi, khác biệt; thay đổi, khác nhau", "context": "It measures localised **variations** in the direction and intensity of this magnetic field."},
+  {"word": "conduct", "forms": ["conducted", "conducts"], "sublist": 2, "vi": "được dẫn, truyền; tiến hành, thực hiện", "context": "This technique measures the way electrical pulses are **conducted** through sub-surface soil."},
+  {"word": "consequences", "forms": ["consequently"], "sublist": 2, "vi": "do đó, vì vậy", "context": "**Consequently**, the team is concentrating on areas where they want to clarify pictures…"},
+  {"word": "site", "forms": ["site"], "sublist": 2, "vi": "địa điểm", "context": "British archaeologist Dr Geoffrey Summers has spent ten years studying the **site**."},
+  {"word": "traditional", "forms": ["traditional"], "sublist": 2, "vi": "truyền thống", "context": "…would take far too long to excavate the site using **traditional** techniques alone."},
+  {"word": "layer", "forms": ["layers"], "sublist": 3, "vi": "lớp, tầng", "context": "“If you have multiple **layers**, it can confuse pictures, because you have different…"},
+  {"word": "location", "forms": ["locate"], "sublist": 3, "vi": "xác định vị trí", "context": "…above and beneath the surface, to **locate** the most interesting areas and priorities…"},
+  {"word": "sufficient", "forms": ["sufficient"], "sublist": 3, "vi": "đủ, đầy đủ", "context": "In places the heat was **sufficient** to turn sandstone to glass and to…"},
+  {"word": "techniques", "forms": ["techniques", "technique"], "sublist": 3, "vi": "kỹ thuật", "context": "Thanks to modern remote-sensing **techniques**, a ruined city in Turkey is slowly revealing…"},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "So he decided to use modern **technology** as well to map the entire…"},
+  {"word": "concentration", "forms": ["concentrating"], "sublist": 4, "vi": "tập trung", "context": "Consequently, the team is **concentrating** on areas where they want to clarify pictures…"},
+  {"word": "project", "forms": ["project"], "sublist": 4, "vi": "dự án", "context": "…it revolves around space,” says Scott Branting, an associate director of the **project**."},
+  {"word": "challenge", "forms": ["challenge"], "sublist": 5, "vi": "thách thức", "context": "Excavating the ruins is a **challenge** because of the vast area they cover."},
+  {"word": "image", "forms": ["image"], "sublist": 5, "vi": "hình ảnh", "context": "…field and uses them to produce an **image** of what lies below ground."},
+  {"word": "orientation", "forms": ["reoriented", "orientations"], "sublist": 5, "vi": "định hướng lại; hướng", "context": "…particles in it can be permanently **reoriented**, like a compass needle, to align…"},
+  {"word": "attached", "forms": ["attached"], "sublist": 6, "vi": "gắn vào, gắn bó", "context": "In 1993, Dr Summers hired a special hand-held balloon with a remote-controlled camera **attached**."},
+  {"word": "furthermore", "forms": ["furthermore"], "sublist": 6, "vi": "hơn nữa", "context": "**Furthermore**, the city was never rebuilt."},
+  {"word": "revealed", "forms": ["revealing", "reveal"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "…ruined city in Turkey is slowly **revealing** itself as one of the greatest…"},
+  {"word": "priority", "forms": ["priorities"], "sublist": 7, "vi": "sự ưu tiên", "context": "…the surface, to locate the most interesting areas and **priorities** to start digging."},
+  {"word": "clarity", "forms": ["clarify"], "sublist": 8, "vi": "làm rõ", "context": "…is concentrating on areas where they want to **clarify** pictures from the magnetometry."},
+  {"word": "detected", "forms": ["detects"], "sublist": 8, "vi": "phát hiện", "context": "The magnetometer **detects** differences in the orientations and intensities of these iron particles…"},
+  {"word": "intensity", "forms": ["intensity", "intensities"], "sublist": 8, "vi": "cường độ", "context": "It measures localised variations in the direction and **intensity** of this magnetic field."},
+  {"word": "team", "forms": ["team", "teams"], "sublist": 9, "vi": "đội, nhóm", "context": "…1994 season, Dr Summers and his **team** had a jigsaw of aerial photographs…"},
+  {"word": "enormous", "forms": ["enormous"], "sublist": 10, "vi": "khổng lồ, to lớn", "context": "…mountainside are the ruins of an **enormous** city, contained by crumbling defensive walls…"}
+ ],
+ "collocations": [
+  {"collocation": "cover (an) area", "forms": ["area they cover"], "vi": "bao phủ một khu vực"},
+  {"collocation": "modern technology", "forms": ["modern technology"], "vi": "công nghệ hiện đại"},
+  {"collocation": "use (a) technique", "forms": ["using traditional techniques"], "vi": "dùng kỹ thuật"},
+  {"collocation": "vast area", "forms": ["vast area"], "vi": "khu vực rộng lớn"}
+ ]
+}

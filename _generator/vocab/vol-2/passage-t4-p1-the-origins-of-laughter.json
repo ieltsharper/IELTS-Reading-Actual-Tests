@@ -1,0 +1,42 @@
+{
+ "awl": [
+  {"word": "analysis", "forms": ["analysis"], "sublist": 1, "vi": "phép phân tích", "context": "…testing such stories with a comparative **analysis** of just how common laughter is…"},
+  {"word": "context", "forms": ["context"], "sublist": 1, "vi": "bối cảnh, ngữ cảnh", "context": "…more obvious than in the boisterous antics, and the original **context** is play."},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…primates, including gorillas, laugh, and anecdotal **evidence** suggests that other social mammals can…"},
+  {"word": "indicate", "forms": ["indicating", "indicator"], "sublist": 1, "vi": "cho thấy, chỉ ra; chỉ số, dấu hiệu", "context": "…a higher pitch when men are present, possibly **indicating** flirtation or even submission."},
+  {"word": "individual", "forms": ["individuals", "individual"], "sublist": 1, "vi": "cá nhân, người; cá nhân, từng cá thể", "context": "…tickling is a way for two **individuals** to signal and test their trust…"},
+  {"word": "involved", "forms": ["involves"], "sublist": 1, "vi": "bao gồm, đòi hỏi", "context": "There is no doubt that laughing typically **involves** groups of people."},
+  {"word": "research", "forms": ["research", "researcher"], "sublist": 1, "vi": "nghiên cứu; nhà nghiên cứu", "context": "New **research** lends weight to the idea that it does."},
+  {"word": "response", "forms": ["response"], "sublist": 1, "vi": "phản ứng, sự đáp lại", "context": "…made by babies and chimpanzees in **response** to tickling during the first year…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…is: does this pant laughter have the same **source** as our own laughter?"},
+  {"word": "variables", "forms": ["vary"], "sublist": 1, "vi": "thay đổi, khác nhau", "context": "These findings underline how chimp and human laughter **vary**."},
+  {"word": "acquisition", "forms": ["acquired"], "sublist": 2, "vi": "có được, tiếp thu", "context": "…with enjoyable and playful interactions has **acquired** a symbolic meaning as an indicator…"},
+  {"word": "institute", "forms": ["institute"], "sublist": 2, "vi": "viện, học viện", "context": "…from Elke Zimmerman, head of the **Institute** for Zoology in Germany, who compared…"},
+  {"word": "interaction", "forms": ["interactions"], "sublist": 3, "vi": "sự tương tác", "context": "…breathing associated with enjoyable and playful **interactions** has acquired a symbolic meaning as…"},
+  {"word": "link", "forms": ["linked"], "sublist": 3, "vi": "được liên kết với", "context": "“Even in rats, laughter, tickle, play and trust are **linked**."},
+  {"word": "reaction", "forms": ["reaction"], "sublist": 3, "vi": "phản ứng", "context": "…most laughter comes as a polite **reaction** to everyday remarks such as “see…"},
+  {"word": "reliance", "forms": ["reliable"], "sublist": 3, "vi": "đáng tin cậy", "context": "…laughing is what makes it a **reliable** signal of trust, according to Tom…"},
+  {"word": "removed", "forms": ["removing"], "sublist": 3, "vi": "loại bỏ, lấy đi", "context": "But after **removing** the context, the parallel between human laughter and a chimp’s…"},
+  {"word": "hypothesis", "forms": ["hypothesis"], "sublist": 4, "vi": "giả thuyết", "context": "This **hypothesis** starts from the observation that although a little tickle can be…"},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "…and nowhere is their talent more **obvious** than in the boisterous antics, and…"},
+  {"word": "parallel", "forms": ["parallel"], "sublist": 4, "vi": "song song, tương đồng", "context": "But after removing the context, the **parallel** between human laughter and a chimp’s…"},
+  {"word": "series", "forms": ["series"], "sublist": 4, "vi": "chuỗi, loạt", "context": "…up a single exhalation into a **series** of shorter with one sound produced…"},
+  {"word": "evolution", "forms": ["evolved"], "sublist": 5, "vi": "tiến hóa, phát triển dần", "context": "“Laughter **evolved** as a signal to others — it almost disappears when we…"},
+  {"word": "modified", "forms": ["modification"], "sublist": 5, "vi": "sự sửa đổi", "context": "What started simply as a **modification** of breathing associated with enjoyable and playful…"},
+  {"word": "symbolic", "forms": ["symbolic"], "sublist": 5, "vi": "mang tính biểu tượng", "context": "…and playful interactions has acquired a **symbolic** meaning as an indicator of pleasure."},
+  {"word": "bond", "forms": ["bonding", "bonded"], "sublist": 6, "vi": "gắn kết, liên kết", "context": "…harder when they are with other men, perhaps as a way of **bonding**."},
+  {"word": "revealed", "forms": ["reveal"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "Using sound spectrographs to **reveal** the pitch and intensity of vocalizations, she discovered…"},
+  {"word": "tapes", "forms": ["tape"], "sublist": 6, "vi": "băng ghi", "context": "When Provine played a **tape** of the pant laughs to 119 of his…"},
+  {"word": "submitted", "forms": ["submission"], "sublist": 7, "vi": "sự phục tùng", "context": "…a higher pitch when men are present, possibly indicating flirtation or even **submission**."},
+  {"word": "unique", "forms": ["uniquely", "unique"], "sublist": 7, "vi": "một cách độc đáo; độc nhất, riêng có", "context": "While joking and wit are **uniquely** human inventions, laughter certainly is not."},
+  {"word": "intensity", "forms": ["intensity"], "sublist": 8, "vi": "cường độ", "context": "…spectrographs to reveal the pitch and **intensity** of vocalizations, she discovered that chimp…"}
+ ],
+ "collocations": [
+  {"collocation": "anecdotal evidence", "forms": ["anecdotal evidence"], "vi": "bằng chứng từ chuyện kể, chưa kiểm chứng"},
+  {"collocation": "common ancestor", "forms": ["common ancestor"], "vi": "tổ tiên chung"},
+  {"collocation": "comparative analysis", "forms": ["comparative analysis"], "vi": "phân tích so sánh"},
+  {"collocation": "compelling evidence", "forms": ["compelling evidence"], "vi": "bằng chứng thuyết phục"},
+  {"collocation": "original context", "forms": ["original context"], "vi": "bối cảnh ban đầu"},
+  {"collocation": "seem obvious", "forms": ["seems obvious"], "vi": "có vẻ hiển nhiên"}
+ ]
+}

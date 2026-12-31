@@ -1,0 +1,43 @@
+{
+ "awl": [
+  {"word": "authority", "forms": ["authorities"], "sublist": 1, "vi": "chính quyền, nhà chức trách", "context": "…other persons were killed, convinced the **authorities** that nitroglycerine production was exceedingly dangerous."},
+  {"word": "established", "forms": ["establishment"], "sublist": 1, "vi": "sự thành lập, cơ sở", "context": "…will, leaving much of his wealth to the **establishment** of the Nobel Prize."},
+  {"word": "financial", "forms": ["financial"], "sublist": 1, "vi": "thuộc tài chính", "context": "…organization to take care of the **financial** assets left by Nobel for this…"},
+  {"word": "issues", "forms": ["issues"], "sublist": 1, "vi": "vấn đề", "context": "…very interested in social and peace-related **issues** and held what were considered radical…"},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "…had to be solved and a **method** had to be developed for the…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "During a two year **period** Alfred Nobel visited Sweden, Germany, France and the…"},
+  {"word": "achieve", "forms": ["achievements"], "sublist": 2, "vi": "thành tựu, thành tích", "context": "…corners of the globe for outstanding **achievements** in physics, chemistry, medicine, literature, and…"},
+  {"word": "construction", "forms": ["construction"], "sublist": 2, "vi": "việc xây dựng, công trình", "context": "In connection with his **construction** work Immanuel Nobel also experimented with different techniques…"},
+  {"word": "final", "forms": ["final"], "sublist": 2, "vi": "cuối cùng", "context": "…Alfred Nobel when he wrote his **final** will which was to include a…"},
+  {"word": "focus", "forms": ["focused"], "sublist": 2, "vi": "tập trung vào", "context": "He **focused** on the development of explosives technology as well as other chemical…"},
+  {"word": "institute", "forms": ["institutions"], "sublist": 2, "vi": "tổ chức, cơ quan", "context": "…Nobel for this purpose and to coordinate the work of the Prize-Awarding **Institutions**."},
+  {"word": "primary", "forms": ["primary"], "sublist": 2, "vi": "chính, chủ yếu", "context": "His **primary** interests were in English literature and poetry as well as in…"},
+  {"word": "sought", "forms": ["seeks"], "sublist": 2, "vi": "tìm kiếm, cố gắng", "context": "…a newspaper “Wealthy, highly-educated elderly gentleman **seeks** lady of mature age, versed in…"},
+  {"word": "constant", "forms": ["constantly"], "sublist": 3, "vi": "liên tục, không ngừng", "context": "Although he lived in Paris much of his life he was **constantly** traveling."},
+  {"word": "coordination", "forms": ["coordinate"], "sublist": 3, "vi": "phối hợp", "context": "…Nobel for this purpose and to **coordinate** the work of the Prize-Awarding Institutions."},
+  {"word": "techniques", "forms": ["techniques"], "sublist": 3, "vi": "kỹ thuật", "context": "…his construction work Immanuel Nobel also experimented with different **techniques** for blasting rocks."},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "He focused on the development of explosives **technology** as well as other chemical inventions,…"},
+  {"word": "concentration", "forms": ["concentrated"], "sublist": 4, "vi": "tập trung", "context": "…to Sweden in 1863, Alfred Nobel **concentrated** on developing nitroglycerine as an explosive."},
+  {"word": "predicted", "forms": ["unpredictable"], "sublist": 4, "vi": "khó đoán trước", "context": "…liquid would explode in a very **unpredictable** manner if subjected to heat and pressure."},
+  {"word": "promote", "forms": ["promoted"], "sublist": 4, "vi": "thúc đẩy, quảng bá", "context": "…which was to include a Prize for persons or organizations who **promoted** peace."},
+  {"word": "exceed", "forms": ["exceeded", "exceedingly"], "sublist": 6, "vi": "vượt quá; cực kỳ", "context": "Although its explosive power greatly **exceeded** that of gunpowder, the liquid would explode…"},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "…Alfred’s horizons his father sent him abroad for further training in **chemical** engineering."},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…von Suttner remained friends and kept writing letters to each other for **decades**."},
+  {"word": "dynamic", "forms": ["dynamism"], "sublist": 7, "vi": "sự năng động", "context": "…mind of the scientist and inventor with the forward-looking **dynamism** of the industrialist."},
+  {"word": "foundation", "forms": ["foundations", "foundation"], "sublist": 7, "vi": "nền tảng, nền móng", "context": "The **foundations** for the prize were laid in 1895 when Alfred Nobel wrote…"},
+  {"word": "insert", "forms": ["insertion"], "sublist": 7, "vi": "sự chèn vào", "context": "…into rods of a size and form suitable for **insertion** into drilling holes."},
+  {"word": "dramatic", "forms": ["dramatic"], "sublist": 8, "vi": "thuộc kịch", "context": "…a great interest in literature and wrote his own poetry and **dramatic** works."},
+  {"word": "intensity", "forms": ["intensively", "intensive"], "sublist": 8, "vi": "một cách chuyên sâu; chuyên sâu, cường độ cao", "context": "…in business activities Nobel himself worked **intensively** in his various laboratories, first in…"},
+  {"word": "radical", "forms": ["radical"], "sublist": 8, "vi": "triệt để, căn bản", "context": "…and peace-related issues and held what were considered **radical** views in his era."},
+  {"word": "founded", "forms": ["founded"], "sublist": 9, "vi": "thành lập", "context": "Over the years he **founded** factories and laboratories in some 90 different places…"},
+  {"word": "mature", "forms": ["mature"], "sublist": 9, "vi": "trưởng thành", "context": "…highly-educated elderly gentleman seeks lady of **mature** age, versed in languages, as secretary…"},
+  {"word": "convinced", "forms": ["convinced"], "sublist": 10, "vi": "tin chắc", "context": "…and several other persons were killed, **convinced** the authorities that nitroglycerine production was…"}
+ ],
+ "collocations": [
+  {"collocation": "develop (a) method", "forms": ["method had to be developed"], "vi": "phát triển phương pháp"},
+  {"collocation": "engage in (an) activity", "forms": ["engaging in business activities"], "vi": "tham gia hoạt động"},
+  {"collocation": "highly educated", "forms": ["highly-educated"], "vi": "có học vấn cao"},
+  {"collocation": "natural science", "forms": ["natural sciences"], "vi": "khoa học tự nhiên"},
+  {"collocation": "related issue", "forms": ["related issues"], "vi": "vấn đề liên quan"}
+ ]
+}

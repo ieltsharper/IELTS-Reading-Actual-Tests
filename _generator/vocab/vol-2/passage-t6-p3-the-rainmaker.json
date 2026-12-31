@@ -1,0 +1,41 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "khu vực", "context": "…lives of millions of people living in coastal water-starved **areas** around the world”."},
+  {"word": "environment", "forms": ["environment", "environmentally"], "sublist": 1, "vi": "môi trường; về mặt môi trường", "context": "“Once it is tuned to the local **environment**, you don’t need anyone there for…"},
+  {"word": "occur", "forms": ["occurred"], "sublist": 1, "vi": "nảy ra (trong đầu)", "context": "It **occurred** to me that you might be able to produce water in…"},
+  {"word": "percent", "forms": ["per cent"], "sublist": 1, "vi": "phần trăm", "context": "While the air outside was dry, the humidity in the greenhouse was 90 **per cent**."},
+  {"word": "response", "forms": ["response"], "sublist": 1, "vi": "phản ứng, sự đáp lại", "context": "…and seawater through the day in **response** to changes in temperature, humidity and sunlight."},
+  {"word": "structure", "forms": ["structures"], "sublist": 1, "vi": "công trình", "context": "…might be aesthetic objections to large **structures** on coastal sites,” says Paton, “but…"},
+  {"word": "construction", "forms": ["constructed", "construction"], "sublist": 2, "vi": "xây dựng, tạo nên; việc xây dựng, công trình", "context": "Paton has **constructed** a double-layered roof with an outer layer of clear polythene…"},
+  {"word": "design", "forms": ["design"], "sublist": 2, "vi": "thiết kế", "context": "In awarding Paton first prize in a **design** competition two years ago, Marco Goldschmied,…"},
+  {"word": "elements", "forms": ["element"], "sublist": 2, "vi": "yếu tố, thành phần", "context": "At the back of the greenhouse sits the third **element**, the main water-production unit."},
+  {"word": "features", "forms": ["feature"], "sublist": 2, "vi": "đặc điểm", "context": "The second **feature** also cools the air for the plants."},
+  {"word": "final", "forms": ["finally"], "sublist": 2, "vi": "cuối cùng", "context": "**Finally**, the hot saturated air hits a condenser."},
+  {"word": "impact", "forms": ["impact"], "sublist": 2, "vi": "tác động", "context": "…idea which has the potential to **impact** on the lives of millions of…"},
+  {"word": "institute", "forms": ["institute"], "sublist": 2, "vi": "viện, học viện", "context": "…Marco Goldschmied, president of the Royal **Institute** of British Architects, called it “a…"},
+  {"word": "potential", "forms": ["potential"], "sublist": 2, "vi": "tiềm năng, tiềm tàng", "context": "…truly original idea which has the **potential** to impact on the lives of…"},
+  {"word": "site", "forms": ["sites"], "sublist": 2, "vi": "địa điểm", "context": "…objections to large structures on coastal **sites**,” says Paton, “but it is a…"},
+  {"word": "constant", "forms": ["constant"], "sublist": 3, "vi": "liên tục, không đổi", "context": "…kept wet and cool by a **constant** trickle of seawater pumped up from…"},
+  {"word": "convention", "forms": ["conventional", "conventionally"], "sublist": 3, "vi": "thông thường, truyền thống; theo cách thông thường", "context": "…the water is twice as expensive as water from a **conventional** desalination plant."},
+  {"word": "ensure", "forms": ["ensure"], "sublist": 3, "vi": "đảm bảo", "context": "On windless days, fans **ensure** a constant flow of air through the greenhouse."},
+  {"word": "layer", "forms": ["layered", "layer", "layers"], "sublist": 3, "vi": "xếp thành lớp; lớp, tầng", "context": "Paton has constructed a double-**layered** roof with an outer layer of clear polythene…"},
+  {"word": "maximum", "forms": ["maximise"], "sublist": 3, "vi": "tối đa hóa", "context": "Visible light can stream through to **maximise** photosynthesis, while heat from the infrared…"},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "…Paton, “but it is a clean **technology** and doesn’t produce pollution or even…"},
+  {"word": "professional", "forms": ["profession"], "sublist": 4, "vi": "nghề nghiệp chuyên môn", "context": "Intrigued, Paton — a lighting engineer by **profession** — started rigging up his own equipment."},
+  {"word": "alter", "forms": ["alter"], "sublist": 5, "vi": "thay đổi, biến đổi", "context": "…on when the sun rises and **alter** flows of air and seawater through…"},
+  {"word": "equivalent", "forms": ["equivalent"], "sublist": 5, "vi": "tương đương", "context": "…by still more seawater — the **equivalent** of the window on Paton’s Moroccan bus."},
+  {"word": "licence", "forms": ["licence"], "sublist": 5, "vi": "giấy phép", "context": "Local scientists, working with Paton under a **licence** from his company Light Works, are…"},
+  {"word": "version", "forms": ["version"], "sublist": 5, "vi": "phiên bản", "context": "…the Persian Gulf — the first commercially viable **version** of his “seawater greenhouse”."},
+  {"word": "decades", "forms": ["decade"], "sublist": 7, "vi": "thập kỷ", "context": "Today, a **decade** on, his dream has taken shape as a giant greenhouse…"},
+  {"word": "equipment", "forms": ["equipment"], "sublist": 7, "vi": "thiết bị", "context": "…— a lighting engineer by profession — started rigging up his own **equipment**."},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "…the seawater greenhouse’s potential is its **unique** combination of desalination and air conditioning."},
+  {"word": "visible", "forms": ["visible"], "sublist": 7, "vi": "nhìn thấy được", "context": "**Visible** light can stream through to maximise photosynthesis, while heat from the infrared…"},
+  {"word": "dramatic", "forms": ["dramatically"], "sublist": 8, "vi": "một cách mạnh mẽ, đáng kể", "context": "…much less water evaporates from the leaves their demand for moisture drops **dramatically**."},
+  {"word": "panel", "forms": ["panels"], "sublist": 10, "vi": "tấm, bảng", "context": "…make it entirely independent of the grid, powered from a few solar **panels**.”"}
+ ],
+ "collocations": [
+  {"collocation": "have potential", "forms": ["has the potential"], "vi": "có tiềm năng"},
+  {"collocation": "large quantities", "forms": ["large quantities"], "vi": "số lượng lớn"},
+  {"collocation": "solar panel", "forms": ["solar panels"], "vi": "tấm pin mặt trời"}
+ ]
+}
