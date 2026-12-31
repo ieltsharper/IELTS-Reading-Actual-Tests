@@ -1,0 +1,38 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approach"], "sublist": 1, "vi": "đến gần", "context": "…in Odyssey, which ships would never **approach**, because the sailors thought its pull…"},
+  {"word": "authority", "forms": ["authoritative"], "sublist": 1, "vi": "có uy tín, đáng tin", "context": "…observation and experimentation rather than the **authoritative** opinion or deductive philosophy of others…"},
+  {"word": "involved", "forms": ["involved"], "sublist": 1, "vi": "tham gia, liên quan", "context": "…large portion of mysticism of alchemy **involved** (such as the transmutation of metal)."},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "In the meantime, Britain became a **major** seafaring nation in 1588 when the…"},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "His research **method** was revolutionary in that he used experiments rather than pure…"},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "His **research** of static electricity using amber and jet only demonstrated that objects…"},
+  {"word": "specific", "forms": ["specific"], "sublist": 1, "vi": "riêng (specific gravity: tỷ trọng)", "context": "…rubbed, would attract bits of paper or other substances of small **specific** gravity."},
+  {"word": "conduct", "forms": ["conducted"], "sublist": 2, "vi": "tiến hành, thực hiện", "context": "For nearly 20 years, William Gilbert **conducted** ingenious experiments to understand magnetism."},
+  {"word": "focus", "forms": ["focus"], "sublist": 2, "vi": "trọng tâm nghiên cứu", "context": "…in chemistry but later changed his **focus** due to the large portion of…"},
+  {"word": "impact", "forms": ["impact"], "sublist": 2, "vi": "tác động", "context": "The **impact** of their findings is eminent."},
+  {"word": "positive", "forms": ["positive"], "sublist": 2, "vi": "dương (điện tích)", "context": "…Fay that discovered that there are actually two electrical charges, **positive** and negative."},
+  {"word": "potential", "forms": ["potential"], "sublist": 2, "vi": "thế (magnetic potential: từ thế)", "context": "…magnetomotive force, also known as magnetic **potential**, was named Gilbert in his honour."},
+  {"word": "traditional", "forms": ["traditional"], "sublist": 2, "vi": "truyền thống", "context": "He also questioned the **traditional** astronomical beliefs."},
+  {"word": "contribution", "forms": ["contribution"], "sublist": 3, "vi": "sự đóng góp", "context": "…this scientific attitude, together with his **contribution** to our knowledge of magnetism, that…"},
+  {"word": "core", "forms": ["core"], "sublist": 3, "vi": "cốt lõi, lõi", "context": "…the earth does around a crystal **core**, and speculated that the moon might…"},
+  {"word": "deduction", "forms": ["deductive"], "sublist": 3, "vi": "suy diễn", "context": "…rather than the authoritative opinion or **deductive** philosophy of others had laid the…"},
+  {"word": "demonstrate", "forms": ["demonstrated"], "sublist": 3, "vi": "chứng minh, cho thấy", "context": "…electricity using amber and jet only **demonstrated** that objects with electrical charges can…"},
+  {"word": "negative", "forms": ["negative"], "sublist": 3, "vi": "âm (điện tích)", "context": "…Fay that discovered that there are actually two electrical charges, positive and **negative**."},
+  {"word": "philosophy", "forms": ["philosophy", "philosophers"], "sublist": 3, "vi": "triết học, triết lý; nhà triết học", "context": "…polarity of the earth and built an entire magnetic **philosophy** on this analogy."},
+  {"word": "attitudes", "forms": ["attitude"], "sublist": 4, "vi": "thái độ", "context": "It was a new **attitude** towards scientific investigation."},
+  {"word": "investigation", "forms": ["investigated", "investigation"], "sublist": 4, "vi": "điều tra, nghiên cứu; cuộc điều tra, nghiên cứu", "context": "He **investigated** the nature of magnetism and electricity."},
+  {"word": "prior", "forms": ["prior"], "sublist": 4, "vi": "trước đó", "context": "**Prior** to him, all that was known of electricity and magnetism was what…"},
+  {"word": "logic", "forms": ["logic"], "sublist": 5, "vi": "logic, lập luận", "context": "…he used experiments rather than pure **logic** and reasoning like the ancient Greek…"},
+  {"word": "neutral", "forms": ["neutralise"], "sublist": 6, "vi": "trung hòa, vô hiệu hóa", "context": "…that rubbing garlic on lodestone can **neutralise** its magnetism, one example being that…"},
+  {"word": "foundation", "forms": ["foundation"], "sublist": 7, "vi": "nền tảng", "context": "…or deductive philosophy of others had laid the very **foundation** for modern science."},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "Later he travelled in the continent and **eventually** settled down in London."},
+  {"word": "analogous", "forms": ["analogy"], "sublist": 9, "vi": "phép so sánh tương đồng", "context": "…polarity of the earth and built an entire magnetic philosophy on this **analogy**."},
+  {"word": "portion", "forms": ["portion"], "sublist": 9, "vi": "phần", "context": "…his focus due to the large **portion** of mysticism of alchemy involved (such…"},
+  {"word": "revolution", "forms": ["revolutionary"], "sublist": 9, "vi": "mang tính cách mạng", "context": "His research method was **revolutionary** in that he used experiments rather than pure…"},
+  {"word": "sphere", "forms": ["spherical"], "sublist": 9, "vi": "có hình cầu", "context": "Thus a perfectly **spherical** lodestone, when aligned with the earth’s poles, would wobble…"}
+ ],
+ "collocations": [
+  {"collocation": "large portion", "forms": ["large portion"], "vi": "phần lớn"},
+  {"collocation": "scientific investigation", "forms": ["scientific investigation"], "vi": "việc tìm hiểu khoa học"}
+ ]
+}

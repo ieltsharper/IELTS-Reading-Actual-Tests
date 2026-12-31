@@ -1,0 +1,32 @@
+{
+ "awl": [
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "His **method** was simple in principle: wherever he sailed, he measured the larvae…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "One of the stranger features of the species belongs to this **period**."},
+  {"word": "principle", "forms": ["principle"], "sublist": 1, "vi": "nguyên tắc, nguyên lý", "context": "His method was simple in **principle**: wherever he sailed, he measured the larvae…"},
+  {"word": "variables", "forms": ["variations"], "sublist": 1, "vi": "sự biến đổi, khác biệt", "context": "**Variations** on that idea survived for centuries, and the puzzle of the eel’s…"},
+  {"word": "conclusion", "forms": ["concluded"], "sublist": 2, "vi": "kết luận", "context": "…as anyone in the ancient world, **concluded** that eels were not born but…"},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "One of the stranger **features** of the species belongs to this period."},
+  {"word": "final", "forms": ["final"], "sublist": 2, "vi": "cuối cùng", "context": "…chemical residues in the fat the eel depends on for its **final** journey."},
+  {"word": "region", "forms": ["region"], "sublist": 2, "vi": "vùng, khu vực", "context": "…the Sargasso Sea, a warm, still **region** of the western Atlantic bounded not…"},
+  {"word": "sex", "forms": ["sex"], "sublist": 3, "vi": "giới tính", "context": "An eel’s **sex** is not fixed when the egg is fertilised; it is…"},
+  {"word": "shift", "forms": ["shift", "shifts"], "sublist": 3, "vi": "chuyển, thay đổi; sự chuyển đổi", "context": "The eyes enlarge greatly and their pigments **shift** towards the blue of deep water;…"},
+  {"word": "cycle", "forms": ["cycle"], "sublist": 4, "vi": "chu kỳ", "context": "…when biology had explained the life **cycle** of almost every other European fish."},
+  {"word": "series", "forms": ["series"], "sublist": 4, "vi": "chuỗi, loạt", "context": "…scientist Johannes Schmidt began a long **series** of Atlantic voyages, towing fine nets…"},
+  {"word": "decline", "forms": ["decline"], "sublist": 5, "vi": "sự suy giảm", "context": "No single cause explains the **decline**."},
+  {"word": "transformation", "forms": ["transformations"], "sublist": 6, "vi": "sự biến đổi", "context": "Arrival at the edge of the continental shelf triggers the first of several **transformations**."},
+  {"word": "adults", "forms": ["adult"], "sublist": 7, "vi": "(con vật) trưởng thành", "context": "…remains the accepted account, although no **adult** European eel has ever been observed…"},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "Pollution leaves **chemical** residues in the fat the eel depends on for its…"},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…from a few years to several **decades**, hunting at night, lying under stones…"},
+  {"word": "isolated", "forms": ["isolated"], "sublist": 7, "vi": "bị cô lập, tách biệt", "context": "…no connection with any other, including **isolated** pools, and they could be seen…"},
+  {"word": "survive", "forms": ["survived"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "Variations on that idea **survived** for centuries, and the puzzle of the eel’s…"},
+  {"word": "intensity", "forms": ["intensively"], "sublist": 8, "vi": "một cách chuyên sâu", "context": "Glass eels are fished **intensively**, in part because eel farming has never managed…"},
+  {"word": "widespread", "forms": ["widespread"], "sublist": 8, "vi": "phổ biến rộng rãi", "context": "…imported from East Asia, is now **widespread** and may leave infected animals unable…"},
+  {"word": "suspended", "forms": ["suspended"], "sublist": 9, "vi": "lơ lửng", "context": "…larva feeds on fine organic material **suspended** in the surface water rather than…"},
+  {"word": "trigger", "forms": ["triggers"], "sublist": 9, "vi": "kích hoạt, gây ra", "context": "Arrival at the edge of the continental shelf **triggers** the first of several transformations."},
+  {"word": "assembly", "forms": ["assembled"], "sublist": 10, "vi": "được lắp ráp, ghép", "context": "The answer, when it came, was **assembled** from the sea rather than from…"}
+ ],
+ "collocations": [
+  {"collocation": "small fraction", "forms": ["small fraction"], "vi": "phần rất nhỏ"},
+  {"collocation": "sparsely populated", "forms": ["sparsely populated"], "vi": "thưa dân"}
+ ]
+}
