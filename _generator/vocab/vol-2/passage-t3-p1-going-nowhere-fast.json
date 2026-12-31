@@ -1,0 +1,34 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area"], "sublist": 1, "vi": "khu vực", "context": "…each network would serve a large **area** around it and people nearby could…"},
+  {"word": "concept", "forms": ["concept"], "sublist": 1, "vi": "khái niệm", "context": "Perhaps the most attractive is the **concept** known as personal rapid transit (PRT),…"},
+  {"word": "create", "forms": ["creating"], "sublist": 1, "vi": "tạo ra", "context": "Of course, **creating** a new transport system will not be cheap or easy."},
+  {"word": "specific", "forms": ["specifically"], "sublist": 1, "vi": "cụ thể là, riêng cho", "context": "…revenue from them—that a road network designed **specifically** for motor vehicles was built."},
+  {"word": "computer", "forms": ["computer"], "sublist": 2, "vi": "máy tính", "context": "…many stations and hop into a **computer**-controlled car which can whisk you to…"},
+  {"word": "cultural", "forms": ["culture"], "sublist": 2, "vi": "văn hóa", "context": "The problem has even persuaded California—that home of car **culture**—to curb traffic growth."},
+  {"word": "design", "forms": ["designed"], "sublist": 2, "vi": "thiết kế", "context": "…revenue from them—that a road network **designed** specifically for motor vehicles was built."},
+  {"word": "maintenance", "forms": ["maintaining"], "sublist": 2, "vi": "duy trì, giữ gìn", "context": "…all those with a stake in **maintaining** the status quo, from private car…"},
+  {"word": "normal", "forms": ["normal"], "sublist": 2, "vi": "bình thường", "context": "…a monorail, so they can drive off the rail onto a **normal** road."},
+  {"word": "alternative", "forms": ["alternatives"], "sublist": 3, "vi": "lựa chọn thay thế", "context": "There’s certainly no shortage of **alternatives**."},
+  {"word": "dominant", "forms": ["dominated", "dominance"], "sublist": 3, "vi": "chi phối, thống trị; sự thống trị", "context": "…pollution belched out by millions of vehicles has **dominated** the debate about transport."},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "Superior **technology** doesn’t always triumph, as the VHS versus Betamax and Windows versus…"},
+  {"word": "annual", "forms": ["annual"], "sublist": 4, "vi": "hằng năm", "context": "…number killed in the First World War—and the **annual** death toll is rising."},
+  {"word": "debate", "forms": ["debate"], "sublist": 4, "vi": "cuộc tranh luận", "context": "…pollution belched out by millions of vehicles has dominated the **debate** about transport."},
+  {"word": "occupational", "forms": ["occupant"], "sublist": 4, "vi": "người cư ngụ", "context": "Once on a road, the **occupant** would take over from the computer, and…"},
+  {"word": "status", "forms": ["status"], "sublist": 4, "vi": "tình trạng (status quo: hiện trạng)", "context": "…with a stake in maintaining the **status** quo, from private car owners to…"},
+  {"word": "network", "forms": ["network"], "sublist": 5, "vi": "mạng lưới", "context": "…car which can whisk you to your destination along a **network** of guideways."},
+  {"word": "revenue", "forms": ["revenue"], "sublist": 5, "vi": "doanh thu", "context": "…became popular—and after governments started earning **revenue** from them—that a road network designed…"},
+  {"word": "incentive", "forms": ["incentive"], "sublist": 6, "vi": "động lực, sự khích lệ", "context": "…and people would have a strong **incentive** not just to use public RUF…"},
+  {"word": "transformation", "forms": ["transform"], "sublist": 6, "vi": "biến đổi, chuyển hóa", "context": "…the underground railway there, an innovative system such as Jensen’s could **transform** cities."},
+  {"word": "transport", "forms": ["transport"], "sublist": 6, "vi": "vận chuyển, giao thông", "context": "…pollution belched out by millions of vehicles has dominated the debate about **transport**."},
+  {"word": "innovation", "forms": ["innovative"], "sublist": 7, "vi": "sáng tạo, đổi mới", "context": "…extending the underground railway there, an **innovative** system such as Jensen’s could transform cities."},
+  {"word": "mode", "forms": ["mode"], "sublist": 7, "vi": "phương thức, chế độ", "context": "But “dual-**mode**” systems might just succeed where PRT seems doomed to fail."},
+  {"word": "infrastructure", "forms": ["infrastructure"], "sublist": 8, "vi": "cơ sở hạ tầng", "context": "With PRT, the **infrastructure** would have to come first—and that would cost megabucks."},
+  {"word": "vehicle", "forms": ["vehicles", "vehicle"], "sublist": 8, "vi": "xe cộ, phương tiện", "context": "…pollution belched out by millions of **vehicles** has dominated the debate about transport."},
+  {"word": "vision", "forms": ["vision"], "sublist": 9, "vi": "tầm nhìn", "context": "It’s a wonderful **vision**, but the odds are stacked against PRT for a…"},
+  {"word": "odd", "forms": ["odds"], "sublist": 10, "vi": "khả năng xảy ra", "context": "It’s a wonderful vision, but the **odds** are stacked against PRT for a…"}
+ ],
+ "collocations": [
+  {"collocation": "transport system", "forms": ["transport system"], "vi": "hệ thống giao thông"}
+ ]
+}

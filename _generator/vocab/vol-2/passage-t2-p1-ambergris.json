@@ -1,0 +1,30 @@
+{
+ "awl": [
+  {"word": "assume", "forms": ["assume"], "sublist": 1, "vi": "cho rằng, giả định", "context": "As a fragrance consumer, you can **assume** that there is no natural ambergris…"},
+  {"word": "available", "forms": ["availability"], "sublist": 1, "vi": "sự sẵn có", "context": "…in it for reasons of cost, **availability** and murky legal issues, most perfumeries…"},
+  {"word": "create", "forms": ["creating", "created"], "sublist": 1, "vi": "tạo ra", "context": "…found ambergris can be harmful by **creating** further incentives to hunt whales for…"},
+  {"word": "derived", "forms": ["derived", "derivative"], "sublist": 1, "vi": "bắt nguồn từ, thu được; chất dẫn xuất, thứ phái sinh", "context": "…is a hard, transparent, wholly-organic material **derived** from the resin of extinct species…"},
+  {"word": "issues", "forms": ["issues"], "sublist": 1, "vi": "vấn đề", "context": "…of cost, availability and murky legal **issues**, most perfumeries prefer to add a…"},
+  {"word": "legal", "forms": ["legal"], "sublist": 1, "vi": "thuộc pháp luật, hợp pháp", "context": "…reasons of cost, availability and murky **legal** issues, most perfumeries prefer to add…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "xử lý", "context": "…stomach juices become hyper-active trying to **process** the irritants, and eventually hard, resinous…"},
+  {"word": "research", "forms": ["researchers"], "sublist": 1, "vi": "nhà nghiên cứu", "context": "Many marine **researchers** are concerned that even the trade in naturally found ambergris…"},
+  {"word": "consumer", "forms": ["consumer"], "sublist": 2, "vi": "người tiêu dùng", "context": "As a fragrance **consumer**, you can assume that there is no natural ambergris…"},
+  {"word": "sought", "forms": ["sought"], "sublist": 2, "vi": "săn đón (sought-after: được săn đón)", "context": "Both of them were among the most **sought**-after substances in the world, almost as…"},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "When a whale **initially** vomits up ambergris, it is soft and has a…"},
+  {"word": "attributed", "forms": ["attributed"], "sublist": 4, "vi": "được cho là do", "context": "…the first Western chronicler who correctly **attributed** ambergris to sperm whales and its vomit."},
+  {"word": "decline", "forms": ["decline"], "sublist": 5, "vi": "sự suy giảm", "context": "…endangered species, whose populations started to **decline** as far back as the 19th…"},
+  {"word": "enhanced", "forms": ["enhance"], "sublist": 6, "vi": "nâng cao, cải thiện", "context": "…is as a valuable fixative in perfumes to **enhance** and prolong the scent."},
+  {"word": "expert", "forms": ["experts"], "sublist": 6, "vi": "chuyên gia", "context": "**Experts** were still guessing its origin thousands of years later, until the long…"},
+  {"word": "incentive", "forms": ["incentives"], "sublist": 6, "vi": "động lực, sự khích lệ", "context": "…can be harmful by creating further **incentives** to hunt whales for this valuable substance."},
+  {"word": "recovery", "forms": ["recovered"], "sublist": 6, "vi": "thu được, tìm thấy", "context": "By the 20th century, ambergris was mainly **recovered** from inside the carcasses of sperm whales."},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "…most perfumeries prefer to add a **chemical** derivative which mimics the properties of ambergris."},
+  {"word": "decades", "forms": ["decade"], "sublist": 7, "vi": "thập kỷ", "context": "…the salty ocean for about a **decade**, the substance hardens with air and…"},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "…trying to process the irritants, and **eventually** hard, resinous lumps are formed around…"},
+  {"word": "ethical", "forms": ["ethics"], "sublist": 9, "vi": "đạo đức học, đạo đức", "context": "…from animals, naturally a question of **ethics** arises, and in the case of…"}
+ ],
+ "collocations": [
+  {"collocation": "commonly accepted", "forms": ["commonly accepted"], "vi": "được chấp nhận rộng rãi"},
+  {"collocation": "international treaty", "forms": ["international treaties"], "vi": "hiệp ước quốc tế"},
+  {"collocation": "legal issue", "forms": ["legal issues"], "vi": "vấn đề pháp lý"}
+ ]
+}

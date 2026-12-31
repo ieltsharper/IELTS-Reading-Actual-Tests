@@ -1,0 +1,30 @@
+{
+ "awl": [
+  {"word": "benefit", "forms": ["benefits"], "sublist": 1, "vi": "lợi ích", "context": "…were so poor that the long-term **benefits** of education seemed unattractive when set…"},
+  {"word": "response", "forms": ["respond"], "sublist": 1, "vi": "phản ứng, đáp lại", "context": "…who stared into space and didn’t **respond** when you asked them questions,” he says."},
+  {"word": "affect", "forms": ["affects"], "sublist": 2, "vi": "ảnh hưởng đến", "context": "…a place as any to investigate how nutrition **affects** development, and vice versa."},
+  {"word": "aspects", "forms": ["aspects"], "sublist": 2, "vi": "khía cạnh", "context": "Hunger blights most **aspects** of Malawian life, so the country is as good…"},
+  {"word": "focus", "forms": ["focus"], "sublist": 2, "vi": "tập trung vào", "context": "It is hard to **focus** the mind on long division when your stomach…"},
+  {"word": "previous", "forms": ["previously"], "sublist": 2, "vi": "trước đây", "context": "…most were children whose families had **previously** kept them at home to work."},
+  {"word": "primary", "forms": ["primary"], "sublist": 2, "vi": "tiểu học", "context": "…not enough classrooms at the Msekeni **primary** school, so half the lessons take…"},
+  {"word": "proportion", "forms": ["proportion"], "sublist": 3, "vi": "tỷ lệ, phần", "context": "The **proportion** of children under five in the developing world who are malnourished…"},
+  {"word": "concentration", "forms": ["concentrate"], "sublist": 4, "vi": "tập trung", "context": "Most immediately, well-fed children find it easier to **concentrate**."},
+  {"word": "investigation", "forms": ["investigate"], "sublist": 4, "vi": "điều tra, nghiên cứu", "context": "…good a place as any to **investigate** how nutrition affects development, and vice versa."},
+  {"word": "alter", "forms": ["altered"], "sublist": 5, "vi": "thay đổi, biến đổi", "context": "One plate of porridge a day completely **altered** the calculation."},
+  {"word": "energy", "forms": ["energetic"], "sublist": 5, "vi": "tràn đầy năng lượng", "context": "…is making people cleverer and more **energetic**, which will help them grow more prosperous."},
+  {"word": "aid", "forms": ["aid"], "sublist": 7, "vi": "sự hỗ trợ, công cụ hỗ trợ", "context": "He thinks food is a priceless teaching **aid**."},
+  {"word": "converted", "forms": ["converted"], "sublist": 7, "vi": "chuyển đổi", "context": "…mixed maize and soyabean flour, enriched with vitamin A) in that **converted** classroom."},
+  {"word": "global", "forms": ["global"], "sublist": 7, "vi": "toàn cầu", "context": "On a **global** scale, the good news is that people are eating better…"},
+  {"word": "voluntary", "forms": ["volunteers"], "sublist": 7, "vi": "tình nguyện viên", "context": "Local **volunteers** do the cooking—turning the dry ingredients into a bland but nutritious…"},
+  {"word": "accompany", "forms": ["accompanied"], "sublist": 8, "vi": "đi kèm, đi cùng", "context": "…influx of new pupils is not **accompanied** by any increase in the number…"},
+  {"word": "crucial", "forms": ["crucially"], "sublist": 8, "vi": "điều quan trọng là", "context": "More **crucially**, though, more and better food helps brains grow and develop."},
+  {"word": "dramatic", "forms": ["dramatically"], "sublist": 8, "vi": "một cách mạnh mẽ, đáng kể", "context": "Pass rates at Msekeni improved **dramatically**, from 30% to 85%."},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "And when they **eventually** join the ranks of the well-off, they can start…"},
+  {"word": "revolution", "forms": ["revolution"], "sublist": 9, "vi": "cuộc cách mạng", "context": "Homo sapiens has grown 50% bigger since the industrial **revolution**."},
+  {"word": "nonetheless", "forms": ["nonetheless"], "sublist": 10, "vi": "tuy nhiên", "context": "…stunted, perhaps not as severely as a muscle would be, but stunted **nonetheless**."},
+  {"word": "odd", "forms": ["odd"], "sublist": 10, "vi": "kỳ lạ", "context": "Given this shortage, it might seem **odd** that one of the school’s purpose-built…"}
+ ],
+ "collocations": [
+  {"collocation": "affect (the) development", "forms": ["affects development"], "vi": "ảnh hưởng đến sự phát triển"}
+ ]
+}
