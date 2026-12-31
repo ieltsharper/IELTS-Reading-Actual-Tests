@@ -1,0 +1,43 @@
+{
+ "awl": [
+  {"word": "benefit", "forms": ["benefits"], "sublist": 1, "vi": "lợi ích", "context": "…that cold snaps have two main **benefits**—they freeze pests that would otherwise destroy…"},
+  {"word": "data", "forms": ["data"], "sublist": 1, "vi": "dữ liệu", "context": "…income for countries, the second climate **data** from the University of East Anglia."},
+  {"word": "economic", "forms": ["economic", "economist", "economists", "economy", "economically", "economies"], "sublist": 1, "vi": "thuộc kinh tế; nhà kinh tế; nền kinh tế; về mặt kinh tế", "context": "Latitude is crucial to a nation’s **economic** strength."},
+  {"word": "environment", "forms": ["environment"], "sublist": 1, "vi": "môi trường", "context": "…improvement in governing institutions are both helped by a favourable **environment**, including climate.”"},
+  {"word": "factors", "forms": ["factors", "factor"], "sublist": 1, "vi": "yếu tố", "context": "…that annual frosts are among the **factors** that distinguish rich nations from poor ones."},
+  {"word": "income", "forms": ["income"], "sublist": 1, "vi": "thu nhập", "context": "The first was average **income** for countries, the second climate data from the…"},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "After two years of **research**, he thinks that he has found a piece…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "So, in Europe, crops can spread quickly across latitudes because climates are **similar**."},
+  {"word": "conclusion", "forms": ["concluded"], "sublist": 2, "vi": "kết luận", "context": "…for the Harvard International Review, they **concluded** that “development surely seems to favour…"},
+  {"word": "institute", "forms": ["institutions"], "sublist": 2, "vi": "tổ chức, cơ quan", "context": "…other factors—such as the presence of **institutions**, including governments, and access to trading…"},
+  {"word": "journal", "forms": ["journal"], "sublist": 2, "vi": "tạp chí chuyên ngành", "context": "Their study is published this month in the **Journal** of Economic Growth."},
+  {"word": "potential", "forms": ["potential"], "sublist": 2, "vi": "tiềm năng, tiềm tàng", "context": "…countries are moneyed—in the former communist colonies, economic **potential** was crushed by politics."},
+  {"word": "region", "forms": ["regions", "region"], "sublist": 2, "vi": "vùng, khu vực", "context": "Masters cites one example: “There are **regions** in India that have been provided…"},
+  {"word": "traditional", "forms": ["traditionally"], "sublist": 2, "vi": "theo truyền thống", "context": "**Traditionally**, Masters says, economists thought that institutions had the biggest effect on the…"},
+  {"word": "ensure", "forms": ["ensure"], "sublist": 3, "vi": "đảm bảo", "context": "…it to become richer; and frosts **ensure** a build-up of moisture in the…"},
+  {"word": "location", "forms": ["location"], "sublist": 3, "vi": "vị trí, địa điểm", "context": "…pointed out striking correlations between the geographical **location** of countries and their wealth."},
+  {"word": "published", "forms": ["published"], "sublist": 3, "vi": "xuất bản, công bố", "context": "Their study is **published** this month in the Journal of Economic Growth."},
+  {"word": "technology", "forms": ["technology", "technologies", "technological"], "sublist": 3, "vi": "công nghệ; thuộc công nghệ", "context": "…governance, it should be spent on **technology** to improve agriculture and to combat disease."},
+  {"word": "access", "forms": ["access"], "sublist": 4, "vi": "sự tiếp cận, truy cập", "context": "…presence of institutions, including governments, and **access** to trading routes—to determine whether a…"},
+  {"word": "annual", "forms": ["annual"], "sublist": 4, "vi": "hằng năm", "context": "…at Tufts University, Boston, show that **annual** frosts are among the factors that…"},
+  {"word": "attributed", "forms": ["attributable"], "sublist": 4, "vi": "được cho là do", "context": "…wealth of nations is too complicated to be **attributable** to just one factor."},
+  {"word": "cycle", "forms": ["cycle"], "sublist": 4, "vi": "chu kỳ", "context": "…crop varieties that can grow in the tropics would break the poverty **cycle**."},
+  {"word": "domestic", "forms": ["domesticated"], "sublist": 4, "vi": "được thuần hóa", "context": "One of the first **domesticated** crops, einkorn wheat, spread quickly from the Middle…"},
+  {"word": "stress", "forms": ["stresses"], "sublist": 4, "vi": "nhấn mạnh", "context": "Masters **stresses** that climate will never be the overriding factor—the wealth of nations…"},
+  {"word": "academic", "forms": ["academics"], "sublist": 5, "vi": "học giả, giảng viên", "context": "The **academics** took two sets of information."},
+  {"word": "author", "forms": ["authors"], "sublist": 6, "vi": "tác giả", "context": "The **authors** speculate that the five-day figure is important; it could be the…"},
+  {"word": "cited", "forms": ["cites", "citing"], "sublist": 6, "vi": "trích dẫn, nêu ra", "context": "Masters **cites** one example: “There are regions in India that have been provided…"},
+  {"word": "minimum", "forms": ["minimum"], "sublist": 6, "vi": "tối thiểu", "context": "…is important; it could be the **minimum** time needed to kill pests in…"},
+  {"word": "motivation", "forms": ["motive"], "sublist": 6, "vi": "động cơ", "context": "…domesticated livestock, which could provide meat, wool and **motive** power in the fields."},
+  {"word": "recovery", "forms": ["recover"], "sublist": 6, "vi": "phục hồi, lấy lại", "context": "The inclement weather froze out the insects, allowing Philadelphia to **recover**."},
+  {"word": "aid", "forms": ["aid"], "sublist": 7, "vi": "viện trợ", "context": "Instead, richer countries should change the way in which foreign **aid** is given."},
+  {"word": "accumulation", "forms": ["accumulation"], "sublist": 8, "vi": "sự tích lũy", "context": "And the **accumulation** of wealth and improvement in governing institutions are both helped…"},
+  {"word": "crucial", "forms": ["crucial"], "sublist": 8, "vi": "rất quan trọng", "context": "Latitude is **crucial** to a nation’s economic strength."},
+  {"word": "uniform", "forms": ["uniformly"], "sublist": 8, "vi": "một cách đồng nhất", "context": "…more frosty days a month are **uniformly** rich, those with fewer than five…"},
+  {"word": "route", "forms": ["routes"], "sublist": 9, "vi": "tuyến đường, lộ trình", "context": "…including governments, and access to trading **routes**—to determine whether a country will do well."},
+  {"word": "likewise", "forms": ["likewise"], "sublist": 10, "vi": "cũng như vậy", "context": "**Likewise**, not all European countries are moneyed—in the former communist colonies, economic potential…"}
+ ],
+ "collocations": [
+  {"collocation": "geographic(al) location", "forms": ["geographical location"], "vi": "vị trí địa lý"}
+ ]
+}
