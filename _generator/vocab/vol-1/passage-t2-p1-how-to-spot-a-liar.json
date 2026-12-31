@@ -1,0 +1,39 @@
+{
+ "awl": [
+  {"word": "analysis", "forms": ["analysing"], "sublist": 1, "vi": "phân tích", "context": "…to get at the truth by **analysing** the same physical cues available to…"},
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "vùng", "context": "…face is directly connected to the **areas** of the brain that process emotion,…"},
+  {"word": "assessment", "forms": ["assess"], "sublist": 1, "vi": "đánh giá", "context": "…lies work best, successful liars need to accurately **assess** other people’s emotional states."},
+  {"word": "available", "forms": ["available"], "sublist": 1, "vi": "sẵn có", "context": "…by analysing the same physical cues **available** to the naked eye and ear."},
+  {"word": "economic", "forms": ["economical"], "sublist": 1, "vi": "tiết kiệm", "context": "…which might, in turn, suggest that someone is being **economical** with the truth."},
+  {"word": "indicate", "forms": ["indicates"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "…a sudden leap in skin conductivity **indicates** nervousness – about getting caught, perhaps…"},
+  {"word": "interpretation", "forms": ["interpret"], "sublist": 1, "vi": "diễn giải, hiểu", "context": "…a single sign,” Ekman says, “but **interpret** clusters of verbal and non-verbal clues…"},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn (tên cơ gò má)", "context": "…just two muscles – the zygomaticus **major** muscles that extend from the cheekbones…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "xử lý", "context": "…the areas of the brain that **process** emotion, the countenance can be a…"},
+  {"word": "research", "forms": ["researchers", "research"], "sublist": 1, "vi": "nhà nghiên cứu; nghiên cứu", "context": "**Researchers** are even programming computers – like those used on Lie Detector –…"},
+  {"word": "affect", "forms": ["affects"], "sublist": 2, "vi": "ảnh hưởng đến", "context": "A genuine smile **affects** not only the corners of the lips but also…"},
+  {"word": "computer", "forms": ["computers"], "sublist": 2, "vi": "máy tính", "context": "Researchers are even programming **computers** – like those used on Lie Detector –…"},
+  {"word": "conduct", "forms": ["conduct"], "sublist": 2, "vi": "dẫn (điện)", "context": "Nervous people typically perspire, and the salts contained in perspiration **conduct** electricity."},
+  {"word": "distinction", "forms": ["distinctive"], "sublist": 2, "vi": "đặc trưng, dễ nhận ra", "context": "…around the eye that produces the **distinctive** “crow’s feet” associated with people who…"},
+  {"word": "injury", "forms": ["injury"], "sublist": 2, "vi": "chấn thương", "context": "Birds do it by feigning **injury** to lead hungry predators away from nesting young."},
+  {"word": "corresponding", "forms": ["correspond"], "sublist": 3, "vi": "tương ứng", "context": "…emotions, which may or may not **correspond** to what the person being tested…"},
+  {"word": "instance", "forms": ["instance"], "sublist": 3, "vi": "ví dụ (for instance)", "context": "Polygraphs, for **instance**, measure respiration, heart rate and skin conductivity, which tend to…"},
+  {"word": "physical", "forms": ["physical"], "sublist": 3, "vi": "thuộc thể chất, vật lý", "context": "…the truth by analysing the same **physical** cues available to the naked eye…"},
+  {"word": "reliance", "forms": ["reliably", "rely"], "sublist": 3, "vi": "một cách đáng tin cậy; dựa vào", "context": "…training, many people can learn to **reliably** detect lies,” says Paul Ekman, professor…"},
+  {"word": "contrast", "forms": ["contrast"], "sublist": 4, "vi": "sự tương phản", "context": "By **contrast**, the lowering of the eyebrows associated with an angry scowl can…"},
+  {"word": "stress", "forms": ["stress"], "sublist": 4, "vi": "sự căng thẳng, áp lực", "context": "…state to watch out for is **stress**, the conflict most liars feel between…"},
+  {"word": "conflict", "forms": ["conflict"], "sublist": 5, "vi": "xung đột", "context": "…watch out for is stress, the **conflict** most liars feel between the truth…"},
+  {"word": "psychology", "forms": ["psychologist", "psychology"], "sublist": 5, "vi": "nhà tâm lý học; tâm lý học", "context": "…human beings – who, according to **psychologist** Gerald Jellison of the University of…"},
+  {"word": "accurate", "forms": ["accurately"], "sublist": 6, "vi": "một cách chính xác", "context": "…lies work best, successful liars need to **accurately** assess other people’s emotional states."},
+  {"word": "brief", "forms": ["briefly"], "sublist": 6, "vi": "trong thời gian ngắn", "context": "…caught when the liar’s true feelings **briefly** leak through the mask of deception."},
+  {"word": "intelligence", "forms": ["intelligence"], "sublist": 6, "vi": "trí thông minh", "context": "Ekman’s research shows that this same emotional **intelligence** is essential for good lie detectors, too."},
+  {"word": "survive", "forms": ["survive", "survival"], "sublist": 7, "vi": "sống sót, tồn tại; sự sống còn", "context": "…successful deceivers by allowing them to **survive** long enough to mate and reproduce."},
+  {"word": "voluntary", "forms": ["voluntarily"], "sublist": 7, "vi": "có chủ ý", "context": "…of the people Ekman tested were able to produce this eyebrow movement **voluntarily**."},
+  {"word": "detected", "forms": ["detector", "detect", "detectors"], "sublist": 8, "vi": "máy dò; phát hiện", "context": "…– like those used on Lie **Detector** – to get at the truth…"}
+ ],
+ "collocations": [
+  {"collocation": "directly connected", "forms": ["directly connected"], "vi": "nối trực tiếp với"},
+  {"collocation": "emotional intelligence", "forms": ["emotional intelligence"], "vi": "trí tuệ cảm xúc"},
+  {"collocation": "facial expression", "forms": ["facial expressions"], "vi": "biểu cảm khuôn mặt"},
+  {"collocation": "provide (a) clue", "forms": ["provides more than enough clues"], "vi": "cung cấp manh mối"}
+ ]
+}

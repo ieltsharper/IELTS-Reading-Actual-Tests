@@ -1,0 +1,37 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approach"], "sublist": 1, "vi": "cách tiếp cận", "context": "In China, farmers had a more practical **approach** to pest control."},
+  {"word": "authority", "forms": ["authority"], "sublist": 1, "vi": "chuyên gia có uy tín", "context": "One **authority**, Chhii Ta-Chun, writing in 1700, stressed how important it was to…"},
+  {"word": "established", "forms": ["established"], "sublist": 1, "vi": "thành lập, thiết lập", "context": "…from one tree to another and **established** nests “by the hundreds of thousands”."},
+  {"word": "labour", "forms": ["labour"], "sublist": 1, "vi": "lao động", "context": "But hand **labour** is not nearly as efficient as ant power...”"},
+  {"word": "percent", "forms": ["per cent"], "sublist": 1, "vi": "phần trăm", "context": "Trees with yellow ants produced almost 20 **per cent** more healthy leaves than those without."},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "**Research** in the early 1960s showed that as long as there were enough…"},
+  {"word": "specific", "forms": ["specifically"], "sublist": 1, "vi": "cụ thể là, riêng cho", "context": "More **specifically**, it started with the predatory yellow citrus ant Oecophylla smaragdina, which…"},
+  {"word": "injury", "forms": ["injured"], "sublist": 2, "vi": "bị thương", "context": "“It is essential to eliminate them so that the trees are not **injured**."},
+  {"word": "maintenance", "forms": ["maintain"], "sublist": 2, "vi": "duy trì, giữ gìn", "context": "…carnivorous ants rather than poisonous chemicals **maintain** a better balance of species in…"},
+  {"word": "traditional", "forms": ["tradition"], "sublist": 2, "vi": "truyền thống", "context": "The long **tradition** of ants in the Chinese orchards only began to waver…"},
+  {"word": "considerable", "forms": ["considerable"], "sublist": 3, "vi": "đáng kể", "context": "…mealy bugs, waxy-coated scale insects which can do **considerable** damage to fruit trees."},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "**Initially**, farmers relied on nests which they collected from the wild or bought…"},
+  {"word": "reliance", "forms": ["relying", "relied", "rely"], "sublist": 3, "vi": "dựa vào", "context": "Rather than **relying** on divine intervention, they put their faith in frogs, ducks…"},
+  {"word": "apparent", "forms": ["apparent"], "sublist": 4, "vi": "rõ ràng, dễ thấy", "context": "One **apparent** drawback of using ants – and one of the main reasons…"},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "Yet **despite** his reports, many Western biologists were sceptical."},
+  {"word": "job", "forms": ["job"], "sublist": 4, "vi": "công việc", "context": "…the trees, they did an excellent **job** of dispatching some pests – mainly…"},
+  {"word": "stress", "forms": ["stressed"], "sublist": 4, "vi": "nhấn mạnh", "context": "One authority, Chhii Ta-Chun, writing in 1700, **stressed** how important it was to keep…"},
+  {"word": "evolution", "forms": ["evolved"], "sublist": 5, "vi": "tiến hóa, phát triển dần", "context": "Citrus fruits **evolved** in the Far East and the Chinese discovered the delights…"},
+  {"word": "notion", "forms": ["notion"], "sublist": 5, "vi": "quan niệm, khái niệm", "context": "But the **notion** of biological control began with an ant."},
+  {"word": "attached", "forms": ["attached"], "sublist": 6, "vi": "gắn vào, gắn bó", "context": "The bags are all **attached** to twigs and leaves which, with the ants…"},
+  {"word": "diversity", "forms": ["diversity"], "sublist": 6, "vi": "sự đa dạng", "context": "…oranges, lemons and pomelos, China also has the greatest **diversity** of citrus pests."},
+  {"word": "expert", "forms": ["expert"], "sublist": 6, "vi": "thành thạo", "context": "The Chinese had been **expert** in biocontrol for many centuries."},
+  {"word": "migration", "forms": ["migrated"], "sublist": 6, "vi": "di cư", "context": "They wait until the ants have **migrated** into the bladders and take them away."},
+  {"word": "chemical", "forms": ["chemicals", "chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "Although most fruit growers switched to **chemicals**, a few hung onto their ants."},
+  {"word": "deny", "forms": ["denied"], "sublist": 7, "vi": "phủ nhận, từ chối", "context": "The orange growers always **denied** this was a problem but Western scientists thought…"},
+  {"word": "eliminate", "forms": ["eliminate"], "sublist": 7, "vi": "loại bỏ", "context": "“It is essential to **eliminate** them so that the trees are not injured."},
+  {"word": "intervention", "forms": ["intervention"], "sublist": 7, "vi": "sự can thiệp", "context": "Rather than relying on divine **intervention**, they put their faith in frogs, ducks…"},
+  {"word": "abandon", "forms": ["abandoned"], "sublist": 8, "vi": "từ bỏ, bỏ hoang", "context": "Those who **abandoned** ants in favour of chemicals quickly became disillusioned."},
+  {"word": "controversy", "forms": ["controversial"], "sublist": 9, "vi": "gây tranh cãi", "context": "…idea of using one insect to destroy another was new and highly **controversial**."},
+  {"word": "odd", "forms": ["odd"], "sublist": 10, "vi": "lẻ tẻ, thi thoảng mới có", "context": "In the beginning, farmers made do with the **odd** ants’ nests here and there."}
+ ],
+ "collocations": [
+  {"collocation": "highly controversial", "forms": ["highly controversial"], "vi": "gây tranh cãi nhiều"}
+ ]
+}

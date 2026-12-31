@@ -1,0 +1,26 @@
+{
+ "awl": [
+  {"word": "derived", "forms": ["derived"], "sublist": 1, "vi": "bắt nguồn từ, thu được", "context": "Although the name dinosaur is **derived** from the Greek for “terrible lizard”, dinosaurs…"},
+  {"word": "estimate", "forms": ["estimated"], "sublist": 1, "vi": "ước tính", "context": "…long, 5.6m tall and weighing an **estimated** 6.4 tonnes, to the smallest known…"},
+  {"word": "identified", "forms": ["identification"], "sublist": 1, "vi": "sự nhận dạng", "context": "**Identification** of this plan makes it possible to differentiate dinosaurs from any other…"},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "Evolution of this highly efficient **method** of walking also developed in mammals, but…"},
+  {"word": "occur", "forms": ["occurred"], "sublist": 1, "vi": "xảy ra", "context": "…walking also developed in mammals, but among reptiles it **occurred** only in dinosaurs."},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "kỷ (địa chất)", "context": "…the later years of the Triassic **Period** (c248-208 million years ago), from creatures…"},
+  {"word": "significant", "forms": ["significant", "significantly"], "sublist": 1, "vi": "đáng kể, quan trọng; quan trọng hơn cả", "context": "…next level of classification, within reptiles, **significant** differences in the skeletal anatomy of…"},
+  {"word": "variables", "forms": ["varied"], "sublist": 1, "vi": "đa dạng, khác nhau", "context": "…and lifestyles of a large and **varied** group of animals that dominated life…"},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "This unique combination of **features** gave dinosaurs what is known as a “fully…"},
+  {"word": "range", "forms": ["range", "ranged"], "sublist": 2, "vi": "phạm vi, nhiều loại; dao động, trải dài", "context": "Dinosaur skulls are found in a great **range** of shapes and sizes, reflecting the…"},
+  {"word": "dominant", "forms": ["dominated"], "sublist": 3, "vi": "chi phối, thống trị", "context": "…and varied group of animals that **dominated** life on Earth for an extraordinary…"},
+  {"word": "contrast", "forms": ["contrast"], "sublist": 4, "vi": "sự tương phản", "context": "By **contrast**, in ornithischian or bird-hipped dinosaurs, the pubis points backwards towards the…"},
+  {"word": "evolution", "forms": ["evolved", "evolution", "evolve"], "sublist": 5, "vi": "tiến hóa, phát triển dần; sự tiến hóa", "context": "Palaeontologists believe that both dinosaurs and crocodiles **evolved**, in the later years of the…"},
+  {"word": "orientation", "forms": ["orientation"], "sublist": 5, "vi": "hướng đặt, hướng", "context": "However, the **orientation** of these bones follows one of two patterns."},
+  {"word": "comprise", "forms": ["comprised"], "sublist": 7, "vi": "bao gồm", "context": "…a pelvic girdle with each side **comprised** of three bones: the pubis, ilium…"},
+  {"word": "differentiation", "forms": ["differentiate"], "sublist": 7, "vi": "phân biệt, phân hóa", "context": "…this plan makes it possible to **differentiate** dinosaurs from any other types of…"},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "This **unique** combination of features gave dinosaurs what is known as a “fully…"}
+ ],
+ "collocations": [
+  {"collocation": "great range", "forms": ["great range"], "vi": "nhiều loại khác nhau"},
+  {"collocation": "highly efficient", "forms": ["highly efficient"], "vi": "đạt hiệu suất rất cao"},
+  {"collocation": "significant difference", "forms": ["significant differences"], "vi": "sự khác biệt đáng kể"}
+ ]
+}
